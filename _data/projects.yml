@@ -1,0 +1,36 @@
+projects:
+  - title: Chinese–Vietnamese bilingual corpora from subtitle websites for machine translation
+    period: 2024 – 2025
+    role: Principal Investigator
+    funding: Institutional research grant
+    kind: research
+    url: ""
+    summary: Methods for collecting and aligning Chinese–Vietnamese parallel text from subtitle websites (Netflix, TED), released as the CV-NetFlix and CV-TED corpora.
+  - title: Question generation for Vietnamese text based on syntax and semantics
+    period: 2022 – 2023
+    role: Principal Investigator
+    funding: Institutional research grant
+    kind: research
+    url: ""
+    summary: Generating questions from Vietnamese text with syntactic parsing and shallow semantic analysis.
+  - title: Automatic question answering for postgraduate admission counselling
+    period: 2019 – 2020
+    role: Key member
+    funding: HCMC Youth Union Science Incubator Program
+    kind: research
+    url: ""
+    summary: A closed-domain QA system for postgraduate admissions at HCMC University of Food Industry; produced the HUFI-PostGrad corpus.
+  - title: Trungtamduocpham pharmaceutical e-commerce platform
+    period: 2023 – 2024
+    role: Leader, Database & API team
+    funding: ConnectPharm Company
+    kind: application
+    url: https://trungtamduocpham.com/
+    summary: Database design and system-integration APIs for a pharmaceutical e-commerce marketplace.
+  - title: Student management software for labour-export training
+    period: ""
+    role: Project leader
+    funding: Hoang Minh Company
+    kind: application
+    url: ""
+    summary: Management software for trainees in an overseas-employment programme.

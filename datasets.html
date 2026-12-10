@@ -1,0 +1,21 @@
+---
+layout: page
+title: Corpora & Datasets
+permalink: /datasets/
+description: Open corpora released by our group. Please cite the corresponding paper when you use them.
+---
+{% assign ds = site.data.datasets.datasets | group_by: "area" %}
+{% for g in ds %}
+<section class="sec reveal">
+  <h2 class="h-sec">{{ g.name }}</h2>
+  <div class="ds-grid">
+  {% for d in g.items %}
+    <article class="ds-card{% if d.url == '' %} is-soon{% endif %}">
+      <header><h3>{{ d.name }}</h3>{% if d.url != '' %}<a class="lnk" href="{{ d.url }}"><i class="fa-solid fa-download"></i> Access</a>{% else %}<span class="tag tag-status">Forthcoming</span>{% endif %}</header>
+      <p>{{ d.description }}</p>
+      {% if d.cite and d.cite != '' %}<div class="cite"><span class="cite-lbl">Please cite</span>{{ d.cite }}{% if d.doi and d.doi != '' %} <a href="https://doi.org/{{ d.doi }}">doi:{{ d.doi }}</a>{% endif %}</div>{% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}

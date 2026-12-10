@@ -1,0 +1,48 @@
+name: Phuoc Tran
+name_native: Trần Thanh Phước
+title_prefix: Dr.
+# Các cách viết tên được in đậm trong danh sách tác giả, cách nhau bởi |
+highlight_name: "Phuoc Tran|Trần Thanh Phước"
+position: Lecturer & Researcher, Faculty of Information Technology
+roles:
+  - Assistant Dean, Faculty of Information Technology
+  - Head of Information Systems Department
+  - Researcher, Natural Language Processing & Knowledge Discovery Laboratory
+affiliation: Ton Duc Thang University
+affiliation_url: https://it.tdtu.edu.vn
+lab: Natural Language Processing and Knowledge Discovery Laboratory
+lab_url: https://science.tdtu.edu.vn/en/research/NLP-KD
+email: ""
+location: Ho Chi Minh City, Vietnam
+photo: ""
+cv_pdf: ""
+bio: |
+  I am a lecturer at the **Faculty of Information Technology, Ton Duc Thang University** (Ho Chi Minh City, Vietnam),
+  where I serve as Assistant Dean and Head of the Information Systems Department, and a researcher with the
+  **Natural Language Processing and Knowledge Discovery Laboratory**.
+
+  My research centres on **natural language processing for Vietnamese and other low-resource languages**.
+  I began with Chinese–Vietnamese machine translation (word alignment, unknown words, pre-ordering and
+  bilingual corpus construction) and have since extended this work to question answering, sentiment and
+  aspect-based sentiment analysis, text classification, fake-news detection and knowledge-graph-based
+  recommendation. A common thread is building **open corpora and benchmarks** for Vietnamese and releasing
+  them to the community.
+
+  I received the B.Sc. in Information Technology from Ho Chi Minh City University of Education (2006), and the
+  M.Sc. (2011) and Ph.D. (2018) in Computer Science from the University of Science, VNU-HCM.
+interests:
+  - Machine Translation (Chinese–Vietnamese)
+  - Question Answering & Retrieval-Augmented Generation
+  - Sentiment & Aspect-Based Sentiment Analysis
+  - Text Classification & Fake News Detection
+  - Corpus Construction & Benchmarks
+  - Knowledge Graphs & Recommender Systems
+  - Information Systems
+  - Computer Vision
+links:
+  google_scholar: https://scholar.google.com/citations?user=qV0b7RkAAAAJ&hl=en
+  orcid: https://orcid.org/0000-0003-0793-9590
+  dblp: https://dblp.org/pid/138/9941.html
+  researchgate: https://www.researchgate.net/profile/Phuoc-Tran
+  github: ""
+  linkedin: ""

@@ -1,0 +1,12 @@
+---
+layout: page
+title: News
+permalink: /news/
+description: Papers, talks and group updates.
+---
+{% assign news = site.data.news.news | sort: "date" | reverse %}
+<ul class="news-list">
+  {% for n in news %}
+  <li class="news-item reveal"><time>{{ n.date | date: "%Y-%m-%d" }}</time><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+  {% endfor %}
+</ul>

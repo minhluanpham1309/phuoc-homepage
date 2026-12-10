@@ -1,0 +1,29 @@
+{%- assign pub = include.pub -%}
+{%- assign uid = include.uid -%}
+{%- assign t = pub.type | default: 'other' -%}
+{%- assign st = pub.status | downcase -%}
+<li class="pub reveal" id="{{ include.label | default: uid }}" data-type="{{ t }}" data-index="{{ pub.indexing | downcase }}"
+    data-search="{{ pub.title | downcase | escape }} {{ pub.authors | downcase | escape }} {{ pub.venue | downcase | escape }} {{ pub.year }}"
+    data-title="{{ pub.title | escape }}" data-authors="{{ pub.authors | escape }}" data-venue="{{ pub.venue | escape }}" data-year="{{ pub.year }}" data-doi="{{ pub.doi }}">
+  {% if include.label %}<span class="pub-label">[{{ include.label }}]</span>{% endif %}
+  <div class="pub-body">
+    <div class="pub-title">{% if pub.url and pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% elsif pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
+    <div class="pub-authors">{% include authors.html authors=pub.authors %}</div>
+    <div class="pub-venue"><em>{{ pub.venue }}</em>, {{ pub.year }}.</div>
+    <div class="pub-meta">
+      <span class="tag tag-{{ t }}">{% case t %}{% when 'journal' %}Journal{% when 'conference' %}Conference{% when 'national' %}National{% else %}Other{% endcase %}</span>
+      {% if pub.indexing and pub.indexing != "" %}{% assign idx = pub.indexing | split: "," %}{% for i in idx %}<span class="tag tag-idx">{{ i | strip }}</span>{% endfor %}{% endif %}
+      {% if pub.status and pub.status != "" and st != "published" %}<span class="tag tag-status{% if st contains 'review' or st contains 'submitted' %} is-review{% endif %}">{{ pub.status }}</span>{% endif %}
+      <span class="pub-links">
+        {% if pub.doi and pub.doi != "" %}<a class="lnk" href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}
+        {% if pub.pdf and pub.pdf != "" %}<a class="lnk" href="{{ pub.pdf | relative_url }}"><i class="fa-regular fa-file-pdf"></i> PDF</a>{% endif %}
+        {% if pub.code and pub.code != "" %}<a class="lnk" href="{{ pub.code }}"><i class="fa-brands fa-github"></i> Code</a>{% endif %}
+        {% if pub.dataset and pub.dataset != "" %}<a class="lnk" href="{{ pub.dataset }}"><i class="fa-solid fa-database"></i> Data</a>{% endif %}
+        {% if pub.abstract and pub.abstract != "" %}<button class="lnk" onclick="togglePanel(this,'abs-{{ uid }}')">Abstract</button>{% endif %}
+        <button class="lnk" onclick="toggleBib(this,'bib-{{ uid }}')">BibTeX</button>
+      </span>
+    </div>
+    {% if pub.abstract and pub.abstract != "" %}<div class="panel" id="abs-{{ uid }}">{{ pub.abstract | markdownify }}</div>{% endif %}
+    <div class="panel panel-bib" id="bib-{{ uid }}"><button class="copy-btn" onclick="copyBib(this)"><i class="fa-regular fa-copy"></i> Copy</button><pre><code>{% if pub.bibtex and pub.bibtex != "" %}{{ pub.bibtex | escape }}{% endif %}</code></pre></div>
+  </div>
+</li>

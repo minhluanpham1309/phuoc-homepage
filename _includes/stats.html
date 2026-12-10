@@ -1,0 +1,50 @@
+{%- assign pubs = site.data.publications.publications -%}
+{%- assign jn = pubs | where: "type", "journal" -%}
+{%- assign scie = jn | where_exp: "x", "x.indexing contains 'SCIE'" -%}
+{%- assign cf = pubs | where: "type", "conference" -%}
+{%- assign na = pubs | where: "type", "national" -%}
+{%- assign other_j = jn.size | minus: scie.size -%}
+{%- assign ds = site.data.datasets.datasets | where_exp: "d", "d.url != ''" -%}
+{%- assign years = pubs | map: "year" | uniq | sort -%}
+{%- assign maxc = 1 -%}
+{%- for y in years -%}{%- assign c = pubs | where: "year", y | size -%}{%- if c > maxc -%}{%- assign maxc = c -%}{%- endif -%}{%- endfor -%}
+<div class="glance">
+  <figure class="tbl reveal">
+    <figcaption><span class="cap">Table 1.</span> Publication summary ({{ years.first }}–{{ years.last }}).</figcaption>
+    <table class="booktabs">
+      <thead><tr><th>Category</th><th class="num">Count</th></tr></thead>
+      <tbody>
+        <tr><td>Journal articles, SCIE-indexed</td><td class="num">{{ scie.size }}</td></tr>
+        <tr><td>Journal articles, other (Scopus / ESCI / ACL)</td><td class="num">{{ other_j }}</td></tr>
+        <tr><td>International conference papers</td><td class="num">{{ cf.size }}</td></tr>
+        <tr><td>National journals &amp; conferences (Vietnam)</td><td class="num">{{ na.size }}</td></tr>
+        <tr class="sum"><td>Total publications</td><td class="num">{{ pubs.size }}</td></tr>
+        <tr><td>Open corpora &amp; datasets released</td><td class="num">{{ ds.size }}</td></tr>
+      </tbody>
+    </table>
+  </figure>
+  <figure class="fig reveal">
+    <figcaption><span class="cap">Figure 1.</span> Publications per year by venue type.</figcaption>
+    <div class="chart" style="--max: {{ maxc }}">
+      <div class="chart-grid" aria-hidden="true">{% assign half = maxc | divided_by: 2 %}<span data-v="{{ maxc }}"></span><span data-v="{{ half }}"></span><span data-v="0"></span></div>
+      <div class="bars">
+      {%- for y in years -%}
+        {%- assign py = pubs | where: "year", y -%}
+        {%- assign cj = py | where: "type", "journal" | size -%}
+        {%- assign cc = py | where: "type", "conference" | size -%}
+        {%- assign cn = py | where: "type", "national" | size -%}
+        <div class="bar" title="{{ y }}: {{ py.size }} ({{ cj }} journal, {{ cc }} conference, {{ cn }} national)">
+          <div class="stack">
+            {% if cn > 0 %}<span class="seg seg-national" style="--v: {{ cn }}"></span>{% endif %}
+            {% if cc > 0 %}<span class="seg seg-conference" style="--v: {{ cc }}"></span>{% endif %}
+            {% if cj > 0 %}<span class="seg seg-journal" style="--v: {{ cj }}"></span>{% endif %}
+          </div>
+          <span class="bar-n">{{ py.size }}</span>
+          <span class="bar-y">{{ y | slice: 2, 2 }}</span>
+        </div>
+      {%- endfor -%}
+      </div>
+    </div>
+    <div class="legend"><span><i class="sw seg-journal"></i>Journal</span><span><i class="sw seg-conference"></i>Int. conference</span><span><i class="sw seg-national"></i>National</span><span class="muted">x-axis: year (’13–’{{ years.last | slice: 2, 2 }})</span></div>
+  </figure>
+</div>

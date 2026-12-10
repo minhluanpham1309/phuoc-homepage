@@ -1,0 +1,44 @@
+{%- assign p = site.data.profile -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo title=false %}
+  {% include jsonld.html %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <title>{% if page.title and page.url != '/' %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} – Ton Duc Thang University{% endif %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body class="{% if page.url == '/' %}is-home{% endif %}">
+  {% include header.html %}
+  {% if page.url == '/' %}
+    {{ content }}
+  {% else %}
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">{{ p.title_prefix }} {{ p.name }} · {{ p.affiliation }}</p>
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.description %}<p class="page-desc">{{ page.description }}</p>{% endif %}
+    </div>
+  </section>
+  <main class="container page-main">
+    {{ content }}
+  </main>
+  {% endif %}
+  {% include footer.html %}
+  <button class="to-top" aria-label="Back to top" onclick="window.scrollTo({top:0})"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>

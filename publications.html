@@ -1,0 +1,43 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+description: Journal articles, conference papers and national publications, numbered by venue type in chronological order.
+---
+{% assign pubs = site.data.publications.publications | sort: "year" | reverse %}
+{% assign nj = pubs | where: "type", "journal" | size %}
+{% assign nc = pubs | where: "type", "conference" | size %}
+{% assign nn = pubs | where: "type", "national" | size %}
+{% assign no = pubs.size | minus: nj | minus: nc | minus: nn %}
+{% assign groups = pubs | group_by: "year" %}
+<div class="toolbar reveal">
+  <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="pub-search" type="search" placeholder="Search title, author, venue, year…"></div>
+  <div class="filter">
+    <button class="chip active" data-filter="all">All <span>{{ pubs.size }}</span></button>
+    {% if nj > 0 %}<button class="chip" data-filter="journal">Journal <span>{{ nj }}</span></button>{% endif %}
+    {% if nc > 0 %}<button class="chip" data-filter="conference">Conference <span>{{ nc }}</span></button>{% endif %}
+    {% if nn > 0 %}<button class="chip" data-filter="national">National <span>{{ nn }}</span></button>{% endif %}
+    <button class="chip chip-idx" data-index="scie">SCIE only</button>
+  </div>
+</div>
+<p class="legend-line muted">Labels: <b>J</b> journal · <b>C</b> international conference · <b>N</b> national (Vietnam). <sup class="corr">*</sup> corresponding author.</p>
+{% assign kj = nj %}{% assign kc = nc %}{% assign kn = nn %}{% assign ko = no %}
+{% for g in groups %}
+<div class="year-group">
+  <h2 class="year"><span>{{ g.name }}</span></h2>
+  <ol class="pubs">
+    {% assign tlist = "journal,conference,national,other" | split: "," %}
+    {% for tt in tlist %}{% assign items = g.items | where: "type", tt %}
+    {% for pub in items %}
+      {% case pub.type %}
+        {% when 'journal' %}{% capture lab %}J{{ kj }}{% endcapture %}{% assign kj = kj | minus: 1 %}
+        {% when 'conference' %}{% capture lab %}C{{ kc }}{% endcapture %}{% assign kc = kc | minus: 1 %}
+        {% when 'national' %}{% capture lab %}N{{ kn }}{% endcapture %}{% assign kn = kn | minus: 1 %}
+        {% else %}{% capture lab %}O{{ ko }}{% endcapture %}{% assign ko = ko | minus: 1 %}
+      {% endcase %}
+      {% include publication.html pub=pub uid=lab label=lab %}
+    {% endfor %}{% endfor %}
+  </ol>
+</div>
+{% endfor %}
+<p class="muted empty-msg" hidden>No publications match.</p>

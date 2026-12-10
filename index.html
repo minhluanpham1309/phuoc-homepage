@@ -1,0 +1,79 @@
+---
+layout: default
+title: About
+---
+{%- assign p = site.data.profile -%}
+{%- assign l = p.links -%}
+{%- assign allpubs = site.data.publications.publications -%}
+{%- assign news = site.data.news.news | sort: "date" | reverse -%}
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="portrait reveal">
+      {% if p.photo and p.photo != "" %}
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.title_prefix }} {{ p.name }}">
+      {% else %}
+      <div class="monogram" aria-label="{{ p.name }}"><span>PT</span><svg viewBox="0 0 200 240" aria-hidden="true"><g class="net"><line x1="30" y1="190" x2="80" y2="150"/><line x1="80" y1="150" x2="140" y2="170"/><line x1="80" y1="150" x2="110" y2="200"/><line x1="140" y1="170" x2="175" y2="130"/><line x1="140" y1="170" x2="110" y2="200"/><circle cx="30" cy="190" r="4"/><circle cx="80" cy="150" r="5"/><circle cx="140" cy="170" r="4"/><circle cx="110" cy="200" r="3"/><circle cx="175" cy="130" r="3"/></g></svg></div>
+      {% endif %}
+      <ul class="id-links">
+        {% if l.google_scholar != "" %}<li><a href="{{ l.google_scholar }}"><i class="ai ai-google-scholar"></i> Google Scholar</a></li>{% endif %}
+        {% if l.orcid != "" %}<li><a href="{{ l.orcid }}"><i class="ai ai-orcid"></i> {{ l.orcid | remove: 'https://orcid.org/' }}</a></li>{% endif %}
+        {% if l.dblp != "" %}<li><a href="{{ l.dblp }}"><i class="ai ai-dblp"></i> DBLP</a></li>{% endif %}
+        {% if l.researchgate != "" %}<li><a href="{{ l.researchgate }}"><i class="ai ai-researchgate"></i> ResearchGate</a></li>{% endif %}
+        {% if p.email != "" %}<li><a href="mailto:{{ p.email }}"><i class="fa-regular fa-envelope"></i> {{ p.email }}</a></li>{% endif %}
+      </ul>
+    </div>
+    <div class="titlepage reveal">
+      <p class="eyebrow">Ph.D. in Computer Science · Natural Language Processing</p>
+      <h1 class="hero-name">{{ p.title_prefix }} {{ p.name }}</h1>
+      <p class="native">{{ p.name_native }}</p>
+      <ol class="affils">
+        <li><sup>1</sup>{{ p.position | remove: ', Faculty of Information Technology' }}, Faculty of Information Technology, <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>, {{ p.location }}</li>
+        <li><sup>2</sup><a href="{{ p.lab_url }}">{{ p.lab }}</a>, {{ p.affiliation }}</li>
+      </ol>
+      <div class="abstract">
+        <p><span class="abs-lbl">Abstract—</span>I study how to make language technology work for Vietnamese and other low-resource languages, from Chinese–Vietnamese machine translation to question answering, sentiment analysis and text classification, with an emphasis on building and releasing open corpora.</p>
+        <p class="kw"><span class="abs-lbl">Index Terms—</span>{% for i in p.interests %}<em>{{ i }}</em>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-book-open"></i> Publications ({{ allpubs.size }})</a>
+        <a class="btn btn-ghost" href="{{ '/datasets/' | relative_url }}"><i class="fa-solid fa-database"></i> Datasets</a>
+        {% if p.cv_pdf and p.cv_pdf != "" %}<a class="btn btn-ghost" href="{{ p.cv_pdf | relative_url }}"><i class="fa-solid fa-file-arrow-down"></i> CV (PDF)</a>{% else %}<a class="btn btn-ghost" href="{{ '/cv/' | relative_url }}"><i class="fa-regular fa-id-card"></i> CV</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container home-main">
+  <section class="sec reveal">
+    <h2 class="h-sec">Biography</h2>
+    <div class="bio prose">{{ p.bio | markdownify }}</div>
+    {% if p.roles.size > 0 %}<ul class="roles">{% for r in p.roles %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+  </section>
+
+  <section class="sec reveal">
+    <h2 class="h-sec">Research at a Glance</h2>
+    {% include stats.html %}
+  </section>
+
+  {% assign selected = allpubs | where: "selected", true | sort: "year" | reverse %}
+  {% if selected.size > 0 %}
+  <section class="sec reveal">
+    <div class="sec-head"><h2 class="h-sec">Selected Publications</h2><a href="{{ '/publications/' | relative_url }}" class="more">Full list <i class="fa-solid fa-arrow-right"></i></a></div>
+    <ol class="pubs pubs-selected">
+      {% for pub in selected %}{% capture sid %}sel{{ forloop.index }}{% endcapture %}{% include publication.html pub=pub uid=sid %}{% endfor %}
+    </ol>
+    <p class="footnote"><sup class="corr">*</sup> Corresponding author.</p>
+  </section>
+  {% endif %}
+
+  {% if news.size > 0 %}
+  <section class="sec reveal">
+    <div class="sec-head"><h2 class="h-sec">News</h2>{% if news.size > 5 %}<a href="{{ '/news/' | relative_url }}" class="more">All news <i class="fa-solid fa-arrow-right"></i></a>{% endif %}</div>
+    <ul class="news-list">
+      {% for n in news limit: 5 %}
+      <li class="news-item"><time>{{ n.date | date: "%Y-%m-%d" }}</time><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</main>

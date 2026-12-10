@@ -1,0 +1,12 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+description: Funded research projects and applied software projects.
+---
+{% assign rs = site.data.projects.projects | where: "kind", "research" %}
+{% assign ap = site.data.projects.projects | where_exp: "x", "x.kind != 'research'" %}
+{% if rs.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Research Projects</h2>
+<ol class="proj-list">{% for pr in rs %}{% include project.html pr=pr %}{% endfor %}</ol></section>{% endif %}
+{% if ap.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Application Projects</h2>
+<ol class="proj-list">{% for pr in ap %}{% include project.html pr=pr %}{% endfor %}</ol></section>{% endif %}

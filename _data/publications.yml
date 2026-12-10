@@ -1,0 +1,945 @@
+publications:
+- title: 'Transformer-Based Multi-Label Classification of User Feedback: Diagnosing Under-Annotation and Domain Shift in Multilingual Hospitality Reviews'
+  authors: Phuoc Tran*, Minh-Luan Pham, Vy-Ha T. Huynh, Thom Nguyen
+  venue: Intelligent Automation & Soft Computing (Tech Science Press)
+  venue_short: IASC
+  year: 2027
+  type: journal
+  indexing: Scopus
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: https://github.com/minhluanpham1309/under-annotation-absa
+  dataset: ''
+  abstract: |
+    mBERT, XLM-R and the mT5-small encoder are fine-tuned for nine-aspect multi-label
+    classification of hotel and restaurant review sentences in English, Vietnamese, Chinese
+    and Japanese, and evaluated on a human-verified Vietnamese hotel-review set and three
+    SemEval test sets. The models keep precision on the target set but lose recall, and most
+    label errors are omissions, which points to under-annotation of the training data rather
+    than domain shift. Re-tuning decision thresholds on target data recovers 4–6 micro-F1 points.
+  bibtex: ''
+- title: Cross-Dataset Evaluation of Collaborative Filtering and Graph-Based Models for POI Recommendation
+  authors: Vy-Ha T. Huynh, Minh-Luan Pham, Phuong Tran, Phuoc Tran*
+  venue: International Journal of Innovative Computing, Information and Control (IJICIC), vol. 22, no. 3
+  venue_short: IJICIC
+  year: 2026
+  type: journal
+  indexing: Scopus, ESCI
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Using Transformer-Based Models for Vietnamese Language Detection
+  authors: Son Tran, Phuoc Tran*
+  venue: 'PLOS ONE, 21(2): e0342898'
+  venue_short: PLOS ONE
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1371/journal.pone.0342898
+  url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342898
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Aspect-Based Sentiment Analysis in Ho Chi Minh City Hotel Reviews Using Aspect-Conditioned BiLSTM With Cross-Aspect Attention and Ordinal Regression
+  authors: Tam Khoi Tran, Phuoc Tran*
+  venue: IEEE Access, vol. 14, pp. 39979–39994
+  venue_short: IEEE Access
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1109/ACCESS.2026.3671083
+  url: https://ieeexplore.ieee.org/document/11421845
+  pdf: ''
+  code: https://github.com/tamkhojj/AC-BiLSTM
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Multimodal Deep Learning for Tourism Recommendation from Post-Merger Administrative Boundary Data in Vietnam
+  authors: Vy-Ha T. Huynh, Phuoc Tran*
+  venue: The 2nd International Conference on Computational Intelligence in Engineering Science (ICCIES 2026), Springer CCIS
+  venue_short: ICCIES 2026
+  year: 2026
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: ''
+  url: https://iccies.tdtu.edu.vn/2026/
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Chinese–Vietnamese Machine Translation in Conversational Contexts with Teencode and Slang Handling
+  authors: Ngoc-Quynh Thang, Ha-Vy Nguyen-Duy, Phuoc Tran*
+  venue: The 2nd International Conference on Computational Intelligence in Engineering Science (ICCIES 2026), Springer CCIS
+  venue_short: ICCIES 2026
+  year: 2026
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-3-032-21625-0_9
+  url: https://link.springer.com/chapter/10.1007/978-3-032-21625-0_9
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'Agentic Workflow for Reliable RAG: Reducing Hallucinations with Coordinated Reasoning'
+  authors: Tien Dat Nguyen, Canh Phong Luong, Phuoc Tran*
+  venue: The 2nd International Conference on Computational Intelligence in Engineering Science (ICCIES 2026), Springer CCIS
+  venue_short: ICCIES 2026
+  year: 2026
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: ''
+  url: https://iccies.tdtu.edu.vn/2026/
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'User Feedback Classification: A Case Study of Electric Manufacturing Vietnam'
+  authors: Kha Nguyen, Khoa Trinh, Phuoc Tran*
+  venue: International Journal of Intelligent Information and Database Systems (IJIIDS)
+  venue_short: IJIIDS
+  year: 2026
+  type: journal
+  indexing: Scopus
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Integrating Knowledge Graphs and Deep Learning for Rug Recommendation System
+  authors: Nhu Q. T. Nguyen, Dat Q. Nguyen, Phuoc Tran*
+  venue: International Journal of Innovative Computing, Information and Control (IJICIC), vol. 22, no. 3, pp. 687–699
+  venue_short: IJICIC
+  year: 2026
+  type: journal
+  indexing: Scopus, ESCI
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.ijicic.org/ijicic-220308.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Fake News Detection System Using Deep Learning Models
+  authors: Phuoc Tran*, Anh-Tuan Huynh
+  venue: International Journal of Innovative Computing, Information and Control (IJICIC), vol. 22, no. 4, pp. 917–928
+  venue_short: IJICIC
+  year: 2026
+  type: journal
+  indexing: Scopus, ESCI
+  status: Published
+  selected: false
+  doi: 10.24507/ijicic.22.04.917
+  url: http://www.ijicic.org/ijicic-220405.pdf
+  pdf: ''
+  code: ''
+  dataset: https://github.com/huynhtuan0106/ViFN-Vietnamese_Fake_New_Datasets_Ver3
+  abstract: ''
+  bibtex: ''
+- title: 'ViHisTourQA: A Domain-Specific Knowledge Graph for Vietnamese History and Tourism Constructed from Unstructured Authoritative Sources'
+  authors: Vinh Hung Nguyen, Hoa An Nguyen, Phuoc Tran*
+  venue: International Journal of Intelligent Information and Database Systems (IJIIDS)
+  venue_short: IJIIDS
+  year: 2026
+  type: journal
+  indexing: Scopus
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'A Large-Scale Vietnamese News Dataset for Text Classification: Construction and Evaluation'
+  authors: Bao Nhan Chau, Dat Duong, Phuoc Tran*
+  venue: IEEE Access, vol. 14, pp. 109797–109808
+  venue_short: IEEE Access
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1109/ACCESS.2026.3711994
+  url: https://ieeexplore.ieee.org/document/11603335
+  pdf: ''
+  code: ''
+  dataset: https://huggingface.co/datasets/BaoNhan/Vietnam_News_3_Sources
+  abstract: ''
+  bibtex: ''
+- title: Dual-Channel Affective Graph Reasoning and Prompt Learning With Adversarial Training for Aspect-Based Sentiment Analysis
+  authors: Tam Khoi Tran, Phuoc Tran*
+  venue: IEEE Access, vol. 14, pp. 113298–113319
+  venue_short: IEEE Access
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1109/ACCESS.2026.3715491
+  url: https://ieeexplore.ieee.org/document/11615247
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'ViSportSent: A Single-Club Vietnamese Football Sentiment Dataset With Hybrid LLM–Human Annotation and Transformer Benchmarks'
+  authors: Minh-Luan Pham, Phuc Nguyen, Phuoc Tran*
+  venue: IEEE Access, vol. 14, pp. 135406–135425
+  venue_short: IEEE Access
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1109/ACCESS.2026.3728267
+  url: https://ieeexplore.ieee.org/document/11670317
+  pdf: ''
+  code: https://github.com/minhluanpham1309/ViSportSent
+  dataset: https://huggingface.co/datasets/LHUThacSi/ViSportSent
+  abstract: |
+    Vietnamese football commentary on YouTube is dense with club-specific slang, sarcasm, extreme emotion, and Vietnamese–English code-switching, which existing Vietnamese sentiment corpora, built mainly for product reviews or education, do not capture. This paper introduces ViSportSent, a single-club Vietnamese football sentiment dataset of 74,916 comments about Manchester United, gathered from 24 Vietnamese YouTube channels and labelled as positive, negative, or neutral. Three large language models label every comment independently under a slang-aware rubric; two human annotators audit the full 27,201-row disagreement branch and a 3,000-row consensus sample; and the 1,606 rows on which a unanimous human consensus contradicted the LLM majority were adjudicated by a third expert and corrected. Every released row carries a label-source flag with a quantified reliability bound. Across a benchmark of eight sentiment systems retrained on the corrected labels, PhoBERT-base-v2 performs best with a macro-F1 of 0.8103±0.0050 over five seeds, a ranking preserved on a 500-row human-verified sample and evaluated further under video-disjoint, temporal, and channel-disjoint splits. A cross-club probe on five other clubs is dual-annotated (Cohen's κ = 0.943). The dataset and source code are released publicly under a CC BY 4.0 license.
+  bibtex: |
+    @article{pham2026visportsent,
+      title={ViSportSent: A Single-Club Vietnamese Football Sentiment Dataset With Hybrid LLM--Human Annotation and Transformer Benchmarks},
+      author={Pham, Minh-Luan and Nguyen, Phuc and Tran, Phuoc},
+      journal={IEEE Access},
+      volume={14},
+      pages={135406--135425},
+      year={2026},
+      doi={10.1109/ACCESS.2026.3728267}
+    }
+- title: 'BiKoop: Bidirectional Koopman Operators with Smooth Regime Gating for Univariate Time Series Forecasting'
+  authors: Phien Nguyen, Khiem Huynh, Phuoc Tran*
+  venue: IEEE Access
+  venue_short: IEEE Access
+  year: 2026
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: ''
+  url: https://ieeexplore.ieee.org/document/11673102
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Developing an Automatic Question Answering System for Primary-Level Informatics Based on Transformer Models
+  authors: Thom Nguyen, Phuoc Tran*, Thanh Phuong Tran, Minh-Luan Pham, Vy-Ha T. Huynh
+  venue: The 19th Conference on Fundamental and Applied IT Research (FAIR 2026)
+  venue_short: FAIR 2026
+  year: 2026
+  type: conference
+  indexing: ''
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'DART-VTC: Drift-Aware Replay and Temporal Adaptation for Large-Scale Vietnamese Topic Classification'
+  authors: Bao Nhan Chau, Tam Khoi Tran, Phuoc Tran*
+  venue: The 40th Pacific Asia Conference on Language, Information and Computation (PACLIC 40)
+  venue_short: PACLIC 40
+  year: 2026
+  type: conference
+  indexing: ACL Anthology
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'VI-MSASar: A Trustworthy Vietnamese Benchmark for Aspect-Based Sentiment Analysis and Sarcasm Detection in Tourism and Restaurant Reviews'
+  authors: Minh-Luan Pham, Vy-Ha T. Huynh, Phuoc Tran*
+  venue: The 6th EAI International Conference on Artificial Intelligence for Communications and Networks (AICON 2026)
+  venue_short: EAI AICON
+  year: 2026
+  type: conference
+  indexing: Scopus
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'ViSAQA: Benchmarking Evidence Sufficiency and Scope Awareness in Vietnamese Student Affairs Question Answering'
+  authors: Huu Dung Nguyen, Van Thinh Nguyen, Bao Nhan Chau, Hoang Kiet Duong, Van Dung Nguyen, Phuoc Tran*
+  venue: The 6th EAI International Conference on Artificial Intelligence for Communications and Networks (AICON 2026)
+  venue_short: EAI AICON
+  year: 2026
+  type: conference
+  indexing: Scopus
+  status: Accepted
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Ứng dụng các mô hình học máy trong phân tích cảm xúc bình luận chính trị – xã hội
+  authors: Trần Đào Minh Hải, Trần Tam Khôi, Lê Thị Vĩnh Thanh, Trần Thanh Phước*
+  venue: Hội thảo Quốc gia lần thứ XXVIII “Một số vấn đề chọn lọc về Công nghệ thông tin và Truyền thông” (VNICT 2025)
+  venue_short: VNICT 2025
+  year: 2025
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/1fS2T7_KSkhWzDERjI_3HxCjyOa0rN_vT/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Xây dựng mô hình lai đa phương thức kết hợp Fuzzy Logic để phân tích nguy cơ bạo lực trong giao tiếp tiếng Việt
+  authors: Nguyễn Thanh Hiền, Đỗ Sĩ Trường, Trần Hữu Anh, Trần Thanh Phước*
+  venue: Hội thảo Quốc gia lần thứ XXVIII “Một số vấn đề chọn lọc về Công nghệ thông tin và Truyền thông” (VNICT 2025)
+  venue_short: VNICT 2025
+  year: 2025
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/1Krv7T9PCMYXIAPb_0XThq9GvAmNXbfvU/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Xây dựng hệ thống hỏi đáp tự động về gốm sử dụng PhoBERT và RAG
+  authors: Nguyễn Văn Trọng, Trần Tam Khôi, Trần Thanh Phước*
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ XVIII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2025)
+  venue_short: FAIR 2025
+  year: 2025
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/15Ezc-qt9qyZRoF6ZuVFtCZSQ0yXRlA80/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Nâng cao hiệu quả truy vấn ảnh bằng văn bản dựa trên mô hình CLIP kết hợp Query-Guided Cross-modal Attention
+  authors: Trần Tam Khôi, Trần Thanh Phước, Văn Thế Thành, Nguyễn Thị Định
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ XVIII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2025)
+  venue_short: FAIR 2025
+  year: 2025
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/17-yjiHHST0f-jgMGCzKNmcFCH4EhRIK5/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'Saigon Tourism: A Domain-Specific Dataset for Question Answering Systems'
+  authors: Tam Khoi Tran, Phuoc Tran*
+  venue: The 1st International Conference on Computational Intelligence in Engineering Science (ICCIES 2025), Springer
+  venue_short: ICCIES 2025
+  year: 2025
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-3-031-98164-7_29
+  url: https://link.springer.com/chapter/10.1007/978-3-031-98164-7_29
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Utilizing Transformer Models to Detect Vietnamese Fake News on Social Media Platforms
+  authors: Anh-Tuan Huynh, Phuoc Tran*
+  venue: KSII Transactions on Internet and Information Systems, vol. 19, no. 2, pp. 472–487
+  venue_short: KSII TIIS
+  year: 2025
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.3837/tiis.2025.02.006
+  url: https://itiis.org/digital-library/102085
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Building Chinese–Vietnamese Bilingual Corpus from TED Talks
+  authors: Phuoc Tran, Phuc-Nghi Nguyen, Dinh-Tu Truong
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 16, no. 7'
+  venue_short: ICIC-ELB
+  year: 2025
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2025/7/elb-16-07-04.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Constructing a Chinese–Vietnamese Bilingual Corpus from Subtitle Websites
+  authors: Phuc-Nghi Nguyen, Phuoc Tran*
+  venue: International Journal of Intelligent Information and Database Systems, vol. 16, no. 4, pp. 385–408
+  venue_short: IJIIDS
+  year: 2024
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: true
+  doi: 10.1504/IJIIDS.2024.141748
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Nhận diện tự động các thành phần trong mô hình thực thể kết hợp
+  authors: Lê Khắc Duy, Trần Thanh Phước*
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ XVII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2024)
+  venue_short: FAIR 2024
+  year: 2024
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/1LDFP9uQEMXHvtj20iuWw9Rw2My8VJ9Du/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Tìm kiếm ảnh dựa trên mạng học sâu và đồ thị tri thức
+  authors: Trần Tam Khôi, Trần Thanh Phước, Văn Thế Thành
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ XVII về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2024)
+  venue_short: FAIR 2024
+  year: 2024
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Using Syntax and Shallow Semantic Analysis for Vietnamese Question Generation
+  authors: Phuoc Tran, Duy Khanh Nguyen, Tram Tran, Bay Vo
+  venue: KSII Transactions on Internet and Information Systems, vol. 17, no. 10, pp. 2718–2731
+  venue_short: KSII TIIS
+  year: 2023
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.3837/tiis.2023.10.007
+  url: https://itiis.org/digital-library/56206
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: 'Sentiment Analysis for a Low-Resource Language: A Study on a Vietnamese University'
+  authors: Quoc-Tuan Vo, Phuoc Tran*, Tram Tran
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 14, no. 11'
+  venue_short: ICIC-ELB
+  year: 2023
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2023/11/elb-14-11-01.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Building a Closed-Domain Question Answering System for a Low-Resource Language
+  authors: Phuoc Tran, Dat Nguyen, Huu-Anh Tran, Thien Nguyen, Tram Tran
+  venue: ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), vol. 22, no. 3, article 82
+  venue_short: ACM TALLIP
+  year: 2023
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1145/3566123
+  url: https://dl.acm.org/doi/10.1145/3566123
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Nghiên cứu một số mô hình hỏi đáp tự động trên miền dữ liệu du lịch
+  authors: Trần Thanh Phước, Nguyễn Duy Khanh, Trần Thanh Trâm
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ XVI về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2023)
+  venue_short: FAIR 2023
+  year: 2023
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: http://vap.ac.vn/proceedingvap/proceeding/article/view/1243
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Sử dụng mô hình BERT để phân tích thái độ người dùng qua các bình luận
+  authors: Nguyễn Tự Thanh Duy, Trần Thanh Phước*, Trần Thanh Trâm, Võ Quốc Tuấn
+  venue: Tạp chí Khoa học Trường Đại học Sư phạm TP.HCM
+  venue_short: HCMUE J. Sci.
+  year: 2023
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://journal.hcmue.edu.vn/index.php/hcmuejos/article/view/3620
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: A Method of Chinese–Vietnamese Bilingual Corpus Construction for Machine Translation
+  authors: Phuoc Tran, Thien Nguyen, Dinh-Hong Vu, Huu-Anh Tran, Bay Vo
+  venue: IEEE Access, vol. 10, pp. 78928–78938
+  venue_short: IEEE Access
+  year: 2022
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1109/ACCESS.2022.3186978
+  url: https://ieeexplore.ieee.org/document/9810266
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Improving Transformer-Based Neural Machine Translation with Prior Alignments
+  authors: Thien Nguyen, Lam Nguyen, Phuoc Tran, Huu Nguyen
+  venue: Complexity, vol. 2021, article ID 5515407
+  venue_short: Complexity
+  year: 2021
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1155/2021/5515407
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Sublemma-Based Neural Machine Translation
+  authors: Thien Nguyen, Huu Nguyen, Phuoc Tran
+  venue: Complexity, vol. 2021, article ID 5935958
+  venue_short: Complexity
+  year: 2021
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1155/2021/5935958
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: An Efficient Hybrid Algorithm for Community Structure Detection in Complex Networks Based on Node Influence
+  authors: Phuong Nguyen Huy Pham, Bich-Ngan Thi Nguyen, Quy Thi Ngoc Co, Nguyen Tu Nguyen, Phuoc Tran*, Václav Snášel
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 12, no. 10'
+  venue_short: ICIC-ELB
+  year: 2021
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2021/10/elb-12-10-03.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Transformer Encoders Incorporating Word Translation for Russian–Vietnamese Machine Translation
+  authors: Thien Nguyen, Trang Nguyen, Huu Nguyen, Phuoc Tran
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 12, no. 1'
+  venue_short: ICIC-ELB
+  year: 2021
+  type: journal
+  indexing: Scopus, Ei
+  status: Published
+  selected: false
+  doi: 10.24507/icicelb.12.01.35
+  url: http://www.icicelb.org/ellb/contents/2021/1/elb-12-01-05.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Phân tích quan điểm xã hội đối với Đại học Phan Thiết
+  authors: Võ Quốc Tuấn, Trần Thanh Phước*, Trần Thanh Trâm
+  venue: Hội nghị Khoa học Quốc gia về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2021)
+  venue_short: FAIR 2021
+  year: 2021
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: http://vap.ac.vn/Portals/0/TuyenTap/2021/12/22/1ecec417207345d595e011cb434f7fe8/54_FAIR2021_paper_35.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Mixed-Level Neural Machine Translation
+  authors: Thien Nguyen, Huu Nguyen, Phuoc Tran
+  venue: Computational Intelligence and Neuroscience, vol. 2020, article ID 8859452
+  venue_short: CIN
+  year: 2020
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1155/2020/8859452
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Projecting Dependency Syntax Labels from English into Vietnamese in English–Vietnamese Bilingual Corpus
+  authors: Phuoc Tran, Van-Deo Duong, Dien Dinh, Bay Vo, Huu Nguyen, Long H. B. Nguyen
+  venue: International Journal of Intelligent Information and Database Systems, vol. 13, no. 1, pp. 17–32
+  venue_short: IJIIDS
+  year: 2020
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1504/IJIIDS.2020.108212
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Hệ thống trả lời tự động tư vấn tuyển sinh sau đại học
+  authors: Trần Thanh Trâm, Trần Thanh Phước*, Nguyễn Thị Anh Thư, Nguyễn Thế Hữu, Văn Thế Thành
+  venue: Hội nghị Khoa học Quốc gia về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2020)
+  venue_short: FAIR 2020
+  year: 2020
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: http://vap.ac.vn/proceedingvap/proceeding/article/view/644
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Korean–Vietnamese Neural Machine Translation System With Korean Morphological Analysis and Word Sense Disambiguation
+  authors: Quang-Phuoc Nguyen, Anh-Dung Vo, Joon-Choul Shin, Phuoc Tran, Cheol-Young Ock
+  venue: IEEE Access, vol. 7, pp. 32602–32616
+  venue_short: IEEE Access
+  year: 2019
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1109/ACCESS.2019.2902270
+  url: https://ieeexplore.ieee.org/document/8660625
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Pre-ordering for Chinese–Vietnamese Statistical Machine Translation
+  authors: Huu-Anh Tran, Heyan Huang, Phuoc Tran*, Shumin Shi, Huu Nguyen
+  venue: IEICE Transactions on Information and Systems, vol. E102-D, no. 2, pp. 375–382
+  venue_short: IEICE Trans.
+  year: 2019
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1587/transinf.2018EDP7211
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: A Sense Tagging Algorithm Using Unsupervised Method
+  authors: Quang Duc Huynh, Phuoc Tran, Huu Nguyen
+  venue: Hội nghị Khoa học Quốc gia về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2019)
+  venue_short: FAIR 2019
+  year: 2019
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: 10.15625/vap.2019.0001
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Collecting Chinese–Vietnamese Texts from Bilingual Websites
+  authors: Minh Trinh, Phuoc Tran*, Nhung Tran
+  venue: 2018 5th NAFOSTED Conference on Information and Computer Science (NICS), pp. 260–264
+  venue_short: NICS 2018
+  year: 2018
+  type: conference
+  indexing: IEEE Xplore
+  status: Published
+  selected: false
+  doi: ''
+  url: https://ieeexplore.ieee.org/document/8606890
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Pre-Ordering of “De Phrase” in Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Le Nguyen, Dien Dinh
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 9, no. 10'
+  venue_short: ICIC-ELB
+  year: 2018
+  type: journal
+  indexing: Scopus, Ei
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2018/10/elb-09-10-01.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Improving a Neural Named Entity Model with Linguistic Factors
+  authors: Hai Nguyen, Long Nguyen, Tan Le, Phuoc Tran*, Huu Nguyen
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 9, no. 5'
+  venue_short: ICIC-ELB
+  year: 2018
+  type: journal
+  indexing: Scopus, Ei
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2018/5/elb-09-05-01.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Dependency-Based Pre-ordering of Preposition Phrase in Chinese–Vietnamese Machine Translation
+  authors: Anh Tran Huu, Phuoc Tran*, Dien Dinh, Vinh Van Vu, Tan Le
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 9, no. 3'
+  venue_short: ICIC-ELB
+  year: 2018
+  type: journal
+  indexing: Scopus, Ei
+  status: Published
+  selected: false
+  doi: ''
+  url: http://www.icicelb.org/ellb/contents/2018/3/elb-09-03-13.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Linguistic-Relationships-Based Approach for Improving Word Alignment
+  authors: Phuoc Tran, Dien Dinh, Tan Le, Long H. B. Nguyen
+  venue: ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), vol. 17, no. 1, article 5
+  venue_short: ACM TALLIP
+  year: 2017
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1145/3133323
+  url: https://dl.acm.org/doi/10.1145/3133323
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Improving Word Alignment Based on Named Entity
+  authors: Phuoc Tran, Dien Dinh, Hien T. Nguyen
+  venue: 'ICIC Express Letters, Part B: Applications, vol. 8, no. 7'
+  venue_short: ICIC-ELB
+  year: 2017
+  type: journal
+  indexing: Scopus, Ei
+  status: Published
+  selected: false
+  doi: ''
+  url: https://www.researchgate.net/publication/317837286_Improving_word_alignment_based_on_named_entity
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Word Re-Segmentation in Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Dien Dinh, Long H. B. Nguyen
+  venue: ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), vol. 16, no. 2, article 12
+  venue_short: ACM TALLIP
+  year: 2016
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: true
+  doi: 10.1145/2988237
+  url: https://dl.acm.org/doi/10.1145/2988237
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: A Character Level Based and Word Level Based Approach for Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Dien Dinh, Hien T. Nguyen
+  venue: Computational Intelligence and Neuroscience, vol. 2016, article ID 9821608
+  venue_short: CIN
+  year: 2016
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1155/2016/9821608
+  url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: An Approach to Construct a Named Entity Annotated English–Vietnamese Bilingual Corpus
+  authors: Long H. B. Nguyen, Dien Dinh, Phuoc Tran
+  venue: ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), vol. 16, no. 2, article 9
+  venue_short: ACM TALLIP
+  year: 2016
+  type: journal
+  indexing: SCIE
+  status: Published
+  selected: false
+  doi: 10.1145/2990191
+  url: https://dl.acm.org/doi/10.1145/2990191
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: A Novel Approach for Handling Unknown Word Problem in Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Dien Dinh
+  venue: International Journal of Computational Linguistics and Chinese Language Processing (IJCLCLP), vol. 19, no. 1, pp. 1–10
+  venue_short: IJCLCLP
+  year: 2014
+  type: journal
+  indexing: ACL Anthology
+  status: Published
+  selected: false
+  doi: ''
+  url: https://aclanthology.org/O14-2001.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Handling Organization Name Unknown Word in Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Tan Le, Dien Dinh, Thao Nguyen
+  venue: The 10th IEEE RIVF International Conference on Computing and Communication Technologies (RIVF 2013), pp. 242–247
+  venue_short: RIVF 2013
+  year: 2013
+  type: conference
+  indexing: IEEE Xplore
+  status: Published
+  selected: false
+  doi: 10.1109/RIVF.2013.6719901
+  url: https://ieeexplore.ieee.org/document/6719901
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Resolving Named Entity Unknown Word in Chinese–Vietnamese Machine Translation
+  authors: Phuoc Tran, Dien Dinh, Linh Tran
+  venue: The 5th International Conference on Knowledge and Systems Engineering (KSE 2013), Springer AISC, pp. 273–284
+  venue_short: KSE 2013
+  year: 2013
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-3-319-02821-7_25
+  url: https://link.springer.com/chapter/10.1007/978-3-319-02821-7_25
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''

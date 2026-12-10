@@ -1,0 +1,9 @@
+{%- assign pr = include.pr -%}
+<li class="proj">
+  <div class="proj-period">{{ pr.period | default: "—" }}</div>
+  <div class="proj-body">
+    <h3>{% if pr.url and pr.url != "" %}<a href="{{ pr.url }}">{{ pr.title }}</a>{% else %}{{ pr.title }}{% endif %}</h3>
+    <p class="proj-meta">{% if pr.role and pr.role != "" %}<span>{{ pr.role }}</span>{% endif %}{% if pr.funding and pr.funding != "" %}<span>{{ pr.funding }}</span>{% endif %}</p>
+    {% if pr.summary and pr.summary != "" %}<div class="proj-sum">{{ pr.summary | markdownify }}</div>{% endif %}
+  </div>
+</li>
