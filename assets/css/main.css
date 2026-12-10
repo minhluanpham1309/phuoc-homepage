@@ -216,3 +216,4 @@ figcaption{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
   .abstract{text-align:left}
 }
 @media print{.site-header,.site-footer,.to-top,.toolbar,.pub-links{display:none}.hero{background:none}}
+.ds-card .tag{font:12px/1.6 var(--sans)}
