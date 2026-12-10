@@ -95,14 +95,14 @@ figcaption{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
 .booktabs td{padding:6px 4px}
 .booktabs .num{text-align:right;font-family:var(--mono);font-size:14px}
 .booktabs tr.sum td{border-top:1px solid var(--rule-2);font-weight:700}
-.chart{position:relative;height:220px;padding-left:28px;border-left:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.chart{position:relative;height:220px;margin-left:28px;border-left:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .chart-grid{position:absolute;inset:0 0 0 0;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
 .chart-grid span{border-top:1px dashed var(--rule);position:relative}
 .chart-grid span::before{content:attr(data-v);position:absolute;left:-26px;top:-9px;font:11px var(--mono);color:var(--muted);width:20px;text-align:right}
-.bars{position:relative;height:100%;display:flex;align-items:flex-end;gap:5px;padding:0 4px}
+.bars{position:absolute;inset:0 0 0 0;display:flex;align-items:flex-end;gap:5px;padding:0 4px}
 .bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;min-width:0}
-.stack{width:100%;max-width:26px;display:flex;flex-direction:column;justify-content:flex-end}
-.seg{display:block;width:100%;height:calc(var(--v) / var(--max) * 200px);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.stack{width:100%;max-width:26px;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.seg{display:block;width:100%;height:calc(var(--v) / var(--max) * 100%);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .fig:not(.in) .seg{transform:scaleY(0)}
 .seg-journal{background:var(--c-journal)}.seg-conference{background:var(--c-conference)}.seg-national{background:var(--c-national)}
 .bar-n{position:absolute;top:calc(100% - 4px - var(--h,0px));font:10px var(--mono);color:var(--muted);display:none}
