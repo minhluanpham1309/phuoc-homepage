@@ -94,7 +94,7 @@ students:
   institution: Lac Hong University
   status: Graduated
   year: '2026'
-  thesis: Sử dụng mô hình học sâu hỗ trợ chẩn đoán bệnh từ dữ liệu lâm sàng
+  thesis: Deep learning models for disease diagnosis support from clinical data
 - name: Trần Kỳ Anh
   level: master
   institution: Ton Duc Thang University
@@ -118,28 +118,28 @@ students:
   institution: HCMC University of Education
   status: Graduated
   year: '2026'
-  thesis: Phát triển ứng dụng hỏi đáp tự động cho nghiệp vụ công tác sinh viên tai HUIT sử dụng các mô hình học sâu
+  thesis: An automatic question answering application for student affairs at HUIT using deep learning models
 - name: Phạm Minh Luân
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
-  thesis: Phát triển mô hình phân tích cảm xúc đa phương thức xuyên ngôn ngữ trong lĩnh vực dịch vụ khách sạn - nhà hàng
+  thesis: Cross-lingual multimodal sentiment analysis for hotel and restaurant services
 - name: Nguyễn Minh Phúc
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
-  thesis: Phát triển hệ thống gợi ý lộ trình học tập cá nhân hoá cho sinh viên ngành Công nghệ thông tin dựa trên đồ thị tri thức và mô hình theo dõi tri thức
+  thesis: Personalized learning-path recommendation for IT students based on knowledge graphs and knowledge tracing
 - name: Phạm Huỳnh Yến Trinh
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
-  thesis: Xây dựng mô hình hỏi đáp về du lịch và lịch sử khu vực Nam bộ
+  thesis: Question answering on tourism and history of Southern Vietnam
 - name: Lâm Văn Tư
   level: master
   institution: HCMC University of Industry and Trade
   status: Ongoing
   year: ''
-  thesis: Xây dựng hệ thống cảnh báo sớm sinh viên có nguy cơ học vụ và đề xuất hỗ trợ cá nhân hóa bằng kỹ thuật học máy
+  thesis: Early warning of academically at-risk students with personalized support recommendations using machine learning
