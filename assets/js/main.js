@@ -96,3 +96,15 @@ function toggleBib(btn, id) {
   idx && idx.addEventListener('click', function () { scie = !scie; idx.classList.toggle('active', scie); apply(); });
   search && search.addEventListener('input', apply);
 })();
+
+/* ---- bilingual EN/VI ---- */
+function applyLang(l){
+  var h=document.documentElement;h.setAttribute('data-lang',l);h.setAttribute('lang',l);
+  document.querySelectorAll('[data-ph-en]').forEach(function(el){el.placeholder=el.getAttribute('data-ph-'+l)||el.getAttribute('data-ph-en');});
+}
+function toggleLang(){
+  var l=document.documentElement.getAttribute('data-lang')==='vi'?'en':'vi';
+  try{localStorage.setItem('lang',l);}catch(e){}
+  applyLang(l);
+}
+document.addEventListener('DOMContentLoaded',function(){applyLang(document.documentElement.getAttribute('data-lang')||'en');});

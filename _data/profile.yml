@@ -1,21 +1,33 @@
 name: Phuoc Tran
 name_native: Trần Thanh Phước
 title_prefix: Dr.
-# Các cách viết tên được in đậm trong danh sách tác giả, cách nhau bởi |
-highlight_name: "Phuoc Tran|Trần Thanh Phước"
+title_prefix_vi: TS.
+highlight_name: Phuoc Tran|Trần Thanh Phước
 position: Lecturer & Researcher, Faculty of Information Technology
+position_vi: Giảng viên, nghiên cứu viên, Khoa Công nghệ Thông tin
 roles:
-  - Assistant Dean, Faculty of Information Technology
-  - Head of Information Systems Department
-  - Key member, Strong Research Group on Natural Language Processing & Knowledge Discovery
+- Assistant Dean, Faculty of Information Technology
+- Head of Information Systems Department
+- Key member, Strong Research Group on Natural Language Processing & Knowledge Discovery
+roles_vi:
+- Trợ lý Trưởng khoa, Khoa Công nghệ Thông tin
+- Trưởng Bộ môn Hệ thống Thông tin
+- Thành viên chủ chốt, Nhóm nghiên cứu mạnh Xử lý ngôn ngữ tự nhiên và Khai phá tri thức
 affiliation: Ton Duc Thang University
+affiliation_vi: Trường Đại học Tôn Đức Thắng
 affiliation_url: https://it.tdtu.edu.vn
 lab: Natural Language Processing and Knowledge Discovery Laboratory
+lab_vi: Phòng thí nghiệm Xử lý ngôn ngữ tự nhiên và Khai phá tri thức
 lab_url: https://science.tdtu.edu.vn/en/research/NLP-KD
 email: tranthanhphuoc@tdtu.edu.vn
 location: Ho Chi Minh City, Vietnam
+location_vi: TP. Hồ Chí Minh, Việt Nam
 photo: /assets/img/phuoc.jpg
-cv_pdf: ""
+cv_pdf: ''
+headline: Ph.D. in Computer Science · Natural Language Processing
+headline_vi: Tiến sĩ Khoa học máy tính · Xử lý ngôn ngữ tự nhiên
+summary: I study how to make language technology work for Vietnamese and other low-resource languages, from Chinese–Vietnamese machine translation to question answering, sentiment analysis and text classification, with an emphasis on building and releasing open corpora.
+summary_vi: Tôi nghiên cứu cách đưa công nghệ ngôn ngữ vào tiếng Việt và các ngôn ngữ ít tài nguyên, từ dịch máy Hoa–Việt đến hỏi đáp tự động, phân tích cảm xúc và phân lớp văn bản, chú trọng xây dựng và công bố các kho ngữ liệu mở.
 bio: |
   I am a lecturer at the **Faculty of Information Technology, Ton Duc Thang University** (Ho Chi Minh City, Vietnam),
   where I serve as Assistant Dean and Head of the Information Systems Department, and a researcher with the
@@ -30,17 +42,34 @@ bio: |
 
   I received the B.Sc. in Information Technology from Ho Chi Minh City University of Education (2006), and the
   M.Sc. in Information Systems (2011) and Ph.D. in Computer Science (2018) from the University of Science, VNU-HCM.
+bio_vi: |
+  Tôi là giảng viên **Khoa Công nghệ Thông tin, Trường Đại học Tôn Đức Thắng** (TP. Hồ Chí Minh), hiện là Trợ lý Trưởng khoa, Trưởng Bộ môn Hệ thống Thông tin và là nghiên cứu viên của **Phòng thí nghiệm Xử lý ngôn ngữ tự nhiên và Khai phá tri thức**.
+
+  Hướng nghiên cứu chính của tôi là **xử lý ngôn ngữ tự nhiên cho tiếng Việt và các ngôn ngữ ít tài nguyên**. Tôi bắt đầu với dịch máy Hoa–Việt (gióng hàng từ, xử lý từ mới, tiền sắp xếp và xây dựng kho ngữ liệu song ngữ), sau đó mở rộng sang hỏi đáp tự động, phân tích cảm xúc và phân tích cảm xúc theo khía cạnh, phân lớp văn bản, phát hiện tin giả và hệ gợi ý dựa trên đồ thị tri thức. Điểm chung của các công trình là xây dựng **kho ngữ liệu và bộ đánh giá mở** cho tiếng Việt và chia sẻ cho cộng đồng.
+
+  Tôi tốt nghiệp Cử nhân Công nghệ Thông tin tại Trường Đại học Sư phạm TP.HCM (2006), Thạc sĩ Hệ thống Thông tin (2011) và Tiến sĩ Khoa học Máy tính (2018) tại Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
 interests:
-  - Machine Translation (Chinese–Vietnamese)
-  - Question Answering & Retrieval-Augmented Generation
-  - Sentiment & Aspect-Based Sentiment Analysis
-  - Text Classification & Fake News Detection
-  - Visual Question Answering
-  - Machine Translation for Low-Resource Language Pairs
-  - Corpus Construction & Benchmarks
-  - Knowledge Graphs & Recommender Systems
-  - Information Systems
-  - Computer Vision
+- Machine Translation (Chinese–Vietnamese)
+- Question Answering & Retrieval-Augmented Generation
+- Sentiment & Aspect-Based Sentiment Analysis
+- Text Classification & Fake News Detection
+- Visual Question Answering
+- Machine Translation for Low-Resource Language Pairs
+- Corpus Construction & Benchmarks
+- Knowledge Graphs & Recommender Systems
+- Information Systems
+- Computer Vision
+interests_vi:
+- Dịch máy (Hoa–Việt)
+- Hỏi đáp tự động và sinh có truy xuất (RAG)
+- Phân tích cảm xúc và cảm xúc theo khía cạnh
+- Phân lớp văn bản và phát hiện tin giả
+- Hỏi đáp trực quan
+- Dịch máy cho các cặp ngôn ngữ ít tài nguyên
+- Xây dựng kho ngữ liệu và bộ đánh giá
+- Đồ thị tri thức và hệ gợi ý
+- Hệ thống thông tin
+- Thị giác máy tính
 links:
   google_scholar: https://scholar.google.com/citations?user=qV0b7RkAAAAJ&hl=en
   orcid: https://orcid.org/0000-0003-0793-9590
@@ -48,5 +77,5 @@ links:
   web_of_science: https://www.webofscience.com/wos/author/record/GLU-1021-2022
   tdtu_profile: https://elit.tdtu.edu.vn/en/profiles/tranthanhphuoc@tdtu.edu.vn/view
   researchgate: https://www.researchgate.net/profile/Phuoc-Tran
-  github: ""
-  linkedin: ""
+  github: ''
+  linkedin: ''

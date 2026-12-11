@@ -1,14 +1,18 @@
 {%- assign p = site.data.profile -%}
 <header class="site-header">
   <nav class="container nav">
-    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">PT</span><span class="brand-name">{{ p.title_prefix }} {{ p.name }}</span></a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')"><i class="fa-solid fa-bars"></i></button>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">PT</span><span class="brand-name">{% include tx.html en=p.title_prefix vi=p.title_prefix_vi %} {% include tx.html en=p.name vi=p.name_native %}</span></a>
+    <div class="nav-right">
+      <button class="lang-toggle" aria-label="Switch language / Chuyển ngôn ngữ" onclick="toggleLang()"><span class="l-en">EN</span><span class="l-vi">VI</span></button>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')"><i class="fa-solid fa-bars"></i></button>
+    </div>
     <ul class="nav-links">
-      {%- assign nav = "About:/,Publications:/publications/,Datasets:/datasets/,Projects:/projects/,Students:/students/,Service:/service/,CV:/cv/,News:/news/" | split: "," -%}
+      {%- assign nav = "about:/,publications:/publications/,datasets:/datasets/,projects:/projects/,students:/students/,service:/service/,cv:/cv/,news:/news/" | split: "," -%}
       {%- for item in nav -%}
-        {%- assign parts = item | split: ":" -%}
-        <li><a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] %}class="active"{% endif %}>{{ parts[0] }}</a></li>
+        {%- assign parts = item | split: ":" -%}{%- capture k %}nav_{{ parts[0] }}{% endcapture -%}
+        <li><a href="{{ parts[1] | relative_url }}" {% if page.url == parts[1] %}class="active"{% endif %}>{% include t.html k=k %}</a></li>
       {%- endfor -%}
+      <li class="hide-sm"><button class="lang-toggle" aria-label="Switch language / Chuyển ngôn ngữ" onclick="toggleLang()"><span class="l-en">EN</span><span class="l-vi">VI</span></button></li>
       <li><button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button></li>
     </ul>
   </nav>

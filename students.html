@@ -1,8 +1,10 @@
 ---
 layout: page
 title: Students & Supervision
+title_vi: Học viên & Nghiên cứu sinh
 permalink: /students/
 description: Doctoral and master's students supervised or co-supervised.
+description_vi: Nghiên cứu sinh và học viên cao học do thầy hướng dẫn hoặc đồng hướng dẫn.
 ---
 {%- assign all = site.data.students.students -%}
 {%- assign phd = all | where: "level", "phd" -%}
@@ -12,19 +14,19 @@ description: Doctoral and master's students supervised or co-supervised.
 {%- assign phd_on = phd | where: "status", "Ongoing" -%}
 {%- assign phd_done = phd | where: "status", "Graduated" | sort: "year" | reverse -%}
 <div class="kpis reveal">
-  <div><span class="kpi">{{ phd.size }}</span><span class="kpi-l">Ph.D. students</span></div>
-  <div><span class="kpi">{{ ms_done.size }}</span><span class="kpi-l">M.Sc. graduated</span></div>
-  <div><span class="kpi">{{ ms_on.size }}</span><span class="kpi-l">M.Sc. in progress</span></div>
+  <div><span class="kpi">{{ phd.size }}</span><span class="kpi-l">{% include t.html k="phd_students" %}</span></div>
+  <div><span class="kpi">{{ ms_done.size }}</span><span class="kpi-l">{% include t.html k="ms_grad" %}</span></div>
+  <div><span class="kpi">{{ ms_on.size }}</span><span class="kpi-l">{% include t.html k="ms_on" %}</span></div>
 </div>
 
-{% if phd.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Doctoral Students</h2>
-<table class="booktabs stu"><thead><tr><th>#</th><th>Student</th><th>Dissertation topic</th><th>Institution</th><th>Status</th></tr></thead><tbody>
-{% for s in phd_on %}<tr><td class="num">{{ forloop.index }}</td><td class="nm">{{ s.name }}</td><td><em>{{ s.thesis }}</em></td><td>{{ s.institution }}</td><td><span class="tag tag-status is-review">In progress</span></td></tr>{% endfor %}
-{% for s in phd_done %}<tr><td class="num">{{ forloop.index | plus: phd_on.size }}</td><td class="nm">{{ s.name }}</td><td><em>{{ s.thesis }}</em></td><td>{{ s.institution }}</td><td><span class="tag">Graduated {{ s.year }}</span></td></tr>{% endfor %}
+{% if phd.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="doctoral" %}</h2>
+<table class="booktabs stu"><thead><tr><th>#</th><th>{% include t.html k="student" %}</th><th>{% include t.html k="diss_topic" %}</th><th>{% include t.html k="institution" %}</th><th>{% include t.html k="status" %}</th></tr></thead><tbody>
+{% for s in phd_on %}<tr><td class="num">{{ forloop.index }}</td><td class="nm">{{ s.name }}</td><td><em>{{ s.thesis }}</em></td><td>{% include tx.html en=s.institution vi=s.institution_vi %}</td><td><span class="tag tag-status is-review">{% include t.html k="in_progress" %}</span></td></tr>{% endfor %}
+{% for s in phd_done %}<tr><td class="num">{{ forloop.index | plus: phd_on.size }}</td><td class="nm">{{ s.name }}</td><td><em>{{ s.thesis }}</em></td><td>{% include tx.html en=s.institution vi=s.institution_vi %}</td><td><span class="tag">{% include t.html k="graduated" %} {{ s.year }}</span></td></tr>{% endfor %}
 </tbody></table></section>{% endif %}
 
-{% if ms.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Master's Students</h2>
-<table class="booktabs stu"><thead><tr><th>#</th><th>Student</th><th>Thesis topic</th><th>Institution</th><th>Status</th></tr></thead><tbody>
-{% for s in ms_on %}<tr><td class="num">{{ forloop.index }}</td><td class="nm">{{ s.name }}</td><td>{% if s.thesis != "" %}<em>{{ s.thesis }}</em>{% else %}<span class="muted">—</span>{% endif %}</td><td>{{ s.institution }}</td><td><span class="tag tag-status is-review">In progress</span></td></tr>{% endfor %}
-{% for s in ms_done %}<tr><td class="num">{{ forloop.index | plus: ms_on.size }}</td><td class="nm">{{ s.name }}</td><td>{% if s.thesis != "" %}<em>{{ s.thesis }}</em>{% else %}<span class="muted">—</span>{% endif %}</td><td>{{ s.institution }}</td><td><span class="tag">Graduated {{ s.year }}</span></td></tr>{% endfor %}
+{% if ms.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="masters" %}</h2>
+<table class="booktabs stu"><thead><tr><th>#</th><th>{% include t.html k="student" %}</th><th>{% include t.html k="thesis_topic" %}</th><th>{% include t.html k="institution" %}</th><th>{% include t.html k="status" %}</th></tr></thead><tbody>
+{% for s in ms_on %}<tr><td class="num">{{ forloop.index }}</td><td class="nm">{{ s.name }}</td><td>{% if s.thesis != "" %}<em>{{ s.thesis }}</em>{% else %}<span class="muted">—</span>{% endif %}</td><td>{% include tx.html en=s.institution vi=s.institution_vi %}</td><td><span class="tag tag-status is-review">{% include t.html k="in_progress" %}</span></td></tr>{% endfor %}
+{% for s in ms_done %}<tr><td class="num">{{ forloop.index | plus: ms_on.size }}</td><td class="nm">{{ s.name }}</td><td>{% if s.thesis != "" %}<em>{{ s.thesis }}</em>{% else %}<span class="muted">—</span>{% endif %}</td><td>{% include tx.html en=s.institution vi=s.institution_vi %}</td><td><span class="tag">{% include t.html k="graduated" %} {{ s.year }}</span></td></tr>{% endfor %}
 </tbody></table></section>{% endif %}

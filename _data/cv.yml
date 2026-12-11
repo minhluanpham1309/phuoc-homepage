@@ -1,55 +1,89 @@
 education:
-  - degree: Ph.D. in Computer Science
-    institution: University of Science, Vietnam National University – Ho Chi Minh City
-    period: "2018"
-    details: "Research on Chinese–Vietnamese machine translation."
-  - degree: M.Sc. in Information Systems
-    institution: University of Science, Vietnam National University – Ho Chi Minh City
-    period: "2011"
-    details: ""
-  - degree: B.Sc. in Information Technology
-    institution: Ho Chi Minh City University of Education
-    period: "2006"
-    details: ""
+- degree: Ph.D. in Computer Science
+  institution: University of Science, Vietnam National University – Ho Chi Minh City
+  period: '2018'
+  details: Research on Chinese–Vietnamese machine translation.
+  degree_vi: Tiến sĩ Khoa học Máy tính
+  institution_vi: Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM
+  details_vi: Nghiên cứu về dịch máy Hoa–Việt.
+- degree: M.Sc. in Information Systems
+  institution: University of Science, Vietnam National University – Ho Chi Minh City
+  period: '2011'
+  details: ''
+  degree_vi: Thạc sĩ Hệ thống Thông tin
+  institution_vi: Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM
+  details_vi: ''
+- degree: B.Sc. in Information Technology
+  institution: Ho Chi Minh City University of Education
+  period: '2006'
+  details: ''
+  degree_vi: Cử nhân Công nghệ Thông tin
+  institution_vi: Trường Đại học Sư phạm TP.HCM
+  details_vi: ''
 experience:
-  - title: Lecturer, Faculty of Information Technology
-    organization: Ton Duc Thang University
-    period: 04/2015 – present
-    details: "Researcher, Natural Language Processing and Knowledge Discovery Laboratory. Head of Information Systems Department. Assistant Dean (2017–2018, 2022–2024, 2025–present)."
-  - title: Leader, Database & API team (collaborator)
-    organization: Trungtamduocpham e-commerce platform, ConnectPharm Company
-    period: 2023 – 2024
-    details: ""
-  - title: Academic Manager (collaborator)
-    organization: KASE
-    period: 2018 – 2021
-    details: ""
-  - title: Lecturer and Researcher, Faculty of Information Technology
-    organization: Ho Chi Minh City University of Industry and Trade
-    period: 12/2006 – 03/2015
-    details: ""
-  - title: Software Engineer
-    organization: BSC Software Company
-    period: 06/2006 – 11/2006
-    details: ""
+- title: Lecturer, Faculty of Information Technology
+  organization: Ton Duc Thang University
+  period: 04/2015 – present
+  details: Researcher, Natural Language Processing and Knowledge Discovery Laboratory. Head of Information Systems Department. Assistant Dean (2017–2018, 2022–2024, 2025–present).
+  title_vi: Giảng viên, Khoa Công nghệ Thông tin
+  organization_vi: Trường Đại học Tôn Đức Thắng
+  details_vi: Nghiên cứu viên Phòng thí nghiệm Xử lý ngôn ngữ tự nhiên và Khai phá tri thức. Trưởng Bộ môn Hệ thống Thông tin. Trợ lý Trưởng khoa (2017–2018, 2022–2024, 2025–nay).
+  period_vi: 04/2015 – nay
+- title: Leader, Database & API team (collaborator)
+  organization: Trungtamduocpham e-commerce platform, ConnectPharm Company
+  period: 2023 – 2024
+  details: ''
+  title_vi: Trưởng nhóm Cơ sở dữ liệu và API (cộng tác)
+  organization_vi: Sàn thương mại điện tử Trung tâm Dược phẩm, Công ty ConnectPharm
+  details_vi: ''
+- title: Academic Manager (collaborator)
+  organization: KASE
+  period: 2018 – 2021
+  details: ''
+  title_vi: Quản lý học thuật (cộng tác)
+  organization_vi: KASE
+  details_vi: ''
+- title: Lecturer and Researcher, Faculty of Information Technology
+  organization: Ho Chi Minh City University of Industry and Trade
+  period: 12/2006 – 03/2015
+  details: ''
+  title_vi: Giảng viên, nghiên cứu viên, Khoa Công nghệ Thông tin
+  organization_vi: Trường Đại học Công Thương TP.HCM
+  details_vi: ''
+- title: Software Engineer
+  organization: BSC Software Company
+  period: 06/2006 – 11/2006
+  details: ''
+  title_vi: Kỹ sư phần mềm
+  organization_vi: Công ty phần mềm BSC
+  details_vi: ''
 grants:
-  - title: "Nghiên cứu và áp dụng mô hình phân lớp văn bản vào bài toán phân loại phản hồi người dùng tại doanh nghiệp cung cấp sản phẩm điện (Text classification for user feedback at an electrical-products enterprise)"
-    period: 2025
-    role: Principal Investigator
-    funding: Institutional research grant
-  - title: "Phương pháp xây dựng kho ngữ liệu song ngữ Hoa–Việt từ trang web phụ đề và ứng dụng trong dịch máy Hoa–Việt (Building a Chinese–Vietnamese bilingual corpus from subtitle websites for machine translation)"
-    period: 2024 – 2025
-    role: Principal Investigator
-    funding: Institutional research grant
-  - title: "Phát sinh câu hỏi cho văn bản tiếng Việt dựa trên cú pháp và ngữ nghĩa (Question generation for Vietnamese text based on syntax and semantics)"
-    period: 2022 – 2023
-    role: Principal Investigator
-    funding: Institutional research grant
-  - title: "Xây dựng hệ thống trả lời tự động về tư vấn tuyển sinh sau đại học tại Trường Đại học Công nghiệp Thực phẩm TP.HCM (Automatic question answering for postgraduate admission counselling)"
-    period: 2019 – 2020
-    role: Key member
-    funding: City-level project, HCMC Youth Union Science Incubator Program
+- title: Nghiên cứu và áp dụng mô hình phân lớp văn bản vào bài toán phân loại phản hồi người dùng tại doanh nghiệp cung cấp sản phẩm điện (Text classification for user feedback at an electrical-products enterprise)
+  period: 2025
+  role: Principal Investigator
+  funding: Institutional research grant
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Phương pháp xây dựng kho ngữ liệu song ngữ Hoa–Việt từ trang web phụ đề và ứng dụng trong dịch máy Hoa–Việt (Building a Chinese–Vietnamese bilingual corpus from subtitle websites for machine translation)
+  period: 2024 – 2025
+  role: Principal Investigator
+  funding: Institutional research grant
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Phát sinh câu hỏi cho văn bản tiếng Việt dựa trên cú pháp và ngữ nghĩa (Question generation for Vietnamese text based on syntax and semantics)
+  period: 2022 – 2023
+  role: Principal Investigator
+  funding: Institutional research grant
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Xây dựng hệ thống trả lời tự động về tư vấn tuyển sinh sau đại học tại Trường Đại học Công nghiệp Thực phẩm TP.HCM (Automatic question answering for postgraduate admission counselling)
+  period: 2019 – 2020
+  role: Key member
+  funding: City-level project, HCMC Youth Union Science Incubator Program
+  role_vi: Thành viên chính
+  funding_vi: Đề tài cấp thành phố (Chương trình Vườn ươm Sáng tạo KH&CN trẻ, Thành Đoàn TP.HCM)
 awards: []
 service:
-  - text: "See the [Service](/service/) page for program committees and journal reviewing."
+- text: See the [Service](/service/) page for program committees and journal reviewing.
+  text_vi: Xem trang [Hoạt động KHCN](/service/) về ban chương trình hội nghị và phản biện tạp chí.
 skills: []

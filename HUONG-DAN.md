@@ -43,3 +43,10 @@ Vercel tự build lại trong khoảng 1 phút.
 bundle install
 bundle exec jekyll serve   # mở http://localhost:4000
 ```
+
+## Song ngữ Anh – Việt
+
+- Trên web có nút **EN | VI** ở thanh menu. Trình duyệt nhớ lựa chọn của người xem; lần đầu sẽ theo ngôn ngữ của trình duyệt.
+- Trong /admin, các ô có chữ **(tiếng Việt)** là bản tiếng Việt (trường `_vi` trong file YAML). Để trống thì web hiện bản tiếng Anh.
+- Tên bài báo, tên đề tài, tên luận văn/luận án, tên tạp chí/hội nghị giữ nguyên một bản, không cần dịch.
+- Chữ cố định của giao diện (menu, tiêu đề mục, nút bấm) nằm trong `_data/i18n.yml`, mỗi mục có `en` và `vi`.

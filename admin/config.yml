@@ -1,6 +1,8 @@
 # Cấu hình trang quản trị (Sveltia CMS).
 # Đăng nhập: bấm "Sign In with Token" và dán GitHub Personal Access Token
 # (fine-grained, chỉ cấp quyền "Contents: Read and write" cho repo này).
+# Song ngữ: trường có đuôi _vi là bản tiếng Việt; để trống thì web dùng bản tiếng Anh.
+# Tên bài báo, tên đề tài, tên luận văn giữ nguyên, không cần bản _vi.
 backend:
   name: github
   repo: minhluanpham1309/phuoc-homepage
@@ -29,19 +31,31 @@ collections:
           - { name: name, label: "Họ tên hiển thị (tiếng Anh)", widget: string }
           - { name: name_native, label: Họ tên tiếng Việt, widget: string, required: false }
           - { name: title_prefix, label: "Học hàm/học vị viết tắt (ví dụ: Dr., Assoc. Prof.)", widget: string, required: false }
+          - { name: title_prefix_vi, label: "Học vị viết tắt tiếng Việt (ví dụ: TS., PGS.TS.)", widget: string, required: false }
           - { name: highlight_name, label: "Tên in đậm trong danh sách tác giả (các cách viết cách nhau bởi |)", widget: string, required: false }
           - { name: position, label: Chức danh, widget: string, required: false }
+          - { name: position_vi, label: "Chức danh (tiếng Việt)", widget: string, required: false }
           - { name: roles, label: Các chức vụ / vai trò, widget: list, required: false, field: { name: role, label: Vai trò, widget: string } }
+          - { name: roles_vi, label: Các chức vụ / vai trò (tiếng Việt), widget: list, required: false, field: { name: role, label: Vai trò, widget: string } }
           - { name: affiliation, label: Cơ quan, widget: string, required: false }
+          - { name: affiliation_vi, label: "Cơ quan (tiếng Việt)", widget: string, required: false }
           - { name: affiliation_url, label: Link cơ quan, widget: string, required: false }
           - { name: lab, label: Phòng thí nghiệm / nhóm nghiên cứu, widget: string, required: false }
+          - { name: lab_vi, label: "Phòng thí nghiệm (tiếng Việt)", widget: string, required: false }
           - { name: lab_url, label: Link phòng thí nghiệm, widget: string, required: false }
           - { name: email, label: Email công khai, widget: string, required: false }
           - { name: location, label: Địa điểm, widget: string, required: false }
+          - { name: location_vi, label: "Địa điểm (tiếng Việt)", widget: string, required: false }
           - { name: photo, label: "Ảnh chân dung (tỉ lệ 5:6, để trống sẽ hiện chữ PT)", widget: image, required: false }
           - { name: cv_pdf, label: File CV (PDF), widget: file, required: false }
-          - { name: bio, label: Tiểu sử (Markdown), widget: markdown }
-          - { name: interests, label: Hướng nghiên cứu, widget: list, field: { name: interest, label: Hướng, widget: string } }
+          - { name: headline, label: "Dòng giới thiệu ngắn trên tên (tiếng Anh)", widget: string, required: false }
+          - { name: headline_vi, label: "Dòng giới thiệu ngắn (tiếng Việt)", widget: string, required: false }
+          - { name: summary, label: "Tóm tắt (Abstract) ở trang chủ (tiếng Anh)", widget: text, required: false }
+          - { name: summary_vi, label: "Tóm tắt ở trang chủ (tiếng Việt)", widget: text, required: false }
+          - { name: bio, label: Tiểu sử (Markdown, tiếng Anh), widget: markdown }
+          - { name: bio_vi, label: Tiểu sử (Markdown, tiếng Việt), widget: markdown, required: false }
+          - { name: interests, label: Hướng nghiên cứu (tiếng Anh), widget: list, field: { name: interest, label: Hướng, widget: string } }
+          - { name: interests_vi, label: Hướng nghiên cứu (tiếng Việt), widget: list, required: false, field: { name: interest, label: Hướng, widget: string } }
           - name: links
             label: Liên kết
             widget: object
@@ -105,7 +119,9 @@ collections:
             fields:
               - { name: name, label: Tên, widget: string }
               - { name: area, label: "Nhóm (ví dụ: Machine translation)", widget: string }
+              - { name: area_vi, label: "Nhóm (tiếng Việt)", widget: string, required: false }
               - { name: description, label: Mô tả, widget: string }
+              - { name: description_vi, label: "Mô tả (tiếng Việt)", widget: string, required: false }
               - { name: url, label: "Link tải (để trống = Forthcoming)", widget: string, required: false }
               - { name: cite, label: Bài cần trích dẫn, widget: text, required: false }
               - { name: doi, label: DOI bài trích dẫn, widget: string, required: false }
@@ -131,9 +147,12 @@ collections:
                   - { label: Dự án ứng dụng, value: application }
               - { name: period, label: Thời gian, widget: string, required: false }
               - { name: role, label: Vai trò, widget: string, required: false }
+              - { name: role_vi, label: "Vai trò (tiếng Việt)", widget: string, required: false }
               - { name: funding, label: Cấp / nguồn tài trợ, widget: string, required: false }
+              - { name: funding_vi, label: "Cấp / nguồn tài trợ (tiếng Việt)", widget: string, required: false }
               - { name: url, label: Link, widget: string, required: false }
               - { name: summary, label: Mô tả (Markdown), widget: markdown, required: false }
+              - { name: summary_vi, label: "Mô tả (Markdown, tiếng Việt)", widget: markdown, required: false }
 
       # ---------- Học viên ----------
       - name: students
@@ -155,6 +174,7 @@ collections:
                   - { label: Nghiên cứu sinh, value: phd }
                   - { label: Thạc sĩ, value: master }
               - { name: institution, label: "Trường (tiếng Anh)", widget: string, required: false }
+              - { name: institution_vi, label: "Trường (tiếng Việt)", widget: string, required: false }
               - name: status
                 label: Tình trạng
                 widget: select
@@ -173,7 +193,7 @@ collections:
           - { name: program_committees, label: Ban chương trình hội nghị, widget: list, required: false, field: { name: name, label: Hội nghị, widget: string } }
           - { name: journal_reviewer, label: Phản biện tạp chí, widget: list, required: false, field: { name: name, label: Tạp chí, widget: string } }
           - { name: conference_reviewer, label: Phản biện hội nghị, widget: list, required: false, field: { name: name, label: Hội nghị, widget: string } }
-          - { name: administration, label: Công tác quản lý, widget: list, required: false, field: { name: name, label: Chức vụ, widget: string } }
+          - { name: administration, label: Công tác quản lý, widget: list, required: false, fields: [{ name: name, label: Chức vụ (tiếng Anh), widget: string }, { name: name_vi, label: Chức vụ (tiếng Việt), widget: string, required: false }] }
 
       # ---------- Tin tức ----------
       - name: news
@@ -189,6 +209,7 @@ collections:
             fields:
               - { name: date, label: Ngày, widget: datetime, time_format: false, format: YYYY-MM-DD }
               - { name: text, label: Nội dung (Markdown), widget: string }
+              - { name: text_vi, label: "Nội dung (tiếng Việt)", widget: string, required: false }
 
       # ---------- CV ----------
       - name: cv
@@ -201,18 +222,25 @@ collections:
             summary: "{{fields.period}} · {{fields.degree}}"
             fields:
               - { name: degree, label: Bằng cấp, widget: string }
+              - { name: degree_vi, label: "Bằng cấp (tiếng Việt)", widget: string, required: false }
               - { name: institution, label: Trường, widget: string }
+              - { name: institution_vi, label: "Trường (tiếng Việt)", widget: string, required: false }
               - { name: period, label: Năm / thời gian, widget: string }
               - { name: details, label: Chi tiết, widget: string, required: false }
+              - { name: details_vi, label: "Chi tiết (tiếng Việt)", widget: string, required: false }
           - name: experience
             label: Công tác
             widget: list
             summary: "{{fields.period}} · {{fields.title}}"
             fields:
               - { name: title, label: Vị trí, widget: string }
+              - { name: title_vi, label: "Vị trí (tiếng Việt)", widget: string, required: false }
               - { name: organization, label: Đơn vị, widget: string }
+              - { name: organization_vi, label: "Đơn vị (tiếng Việt)", widget: string, required: false }
               - { name: period, label: Thời gian, widget: string }
+              - { name: period_vi, label: "Thời gian (tiếng Việt, vd: 2015 – nay)", widget: string, required: false }
               - { name: details, label: Chi tiết, widget: text, required: false }
+              - { name: details_vi, label: "Chi tiết (tiếng Việt)", widget: text, required: false }
           - name: grants
             label: Đề tài nghiên cứu
             widget: list
@@ -222,7 +250,9 @@ collections:
               - { name: title, label: Tên đề tài, widget: string }
               - { name: period, label: Thời gian, widget: string }
               - { name: role, label: Vai trò, widget: string, required: false }
+              - { name: role_vi, label: "Vai trò (tiếng Việt)", widget: string, required: false }
               - { name: funding, label: Cấp đề tài, widget: string, required: false }
+              - { name: funding_vi, label: "Cấp đề tài (tiếng Việt)", widget: string, required: false }
           - name: awards
             label: Giải thưởng
             widget: list
@@ -231,11 +261,13 @@ collections:
             fields:
               - { name: year, label: Năm, widget: string }
               - { name: title, label: Giải thưởng, widget: string }
+              - { name: title_vi, label: "Giải thưởng (tiếng Việt)", widget: string, required: false }
           - name: service
             label: Hoạt động học thuật (phản biện, ban chương trình...)
             widget: list
             fields:
               - { name: text, label: Nội dung (Markdown), widget: string }
+              - { name: text_vi, label: "Nội dung (tiếng Việt)", widget: string, required: false }
           - name: skills
             label: Kỹ năng
             widget: list

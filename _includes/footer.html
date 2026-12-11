@@ -2,10 +2,10 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <strong>{{ p.title_prefix }} {{ p.name }}</strong> <span class="muted">({{ p.name_native }})</span>
-      <p class="muted">{{ p.position }} · {{ p.affiliation }}{% if p.location and p.location != "" %} · {{ p.location }}{% endif %}</p>
+      <strong>{% include tx.html en=p.title_prefix vi=p.title_prefix_vi %} {% include tx.html en=p.name vi=p.name_native %}</strong> <span class="muted i-en">({{ p.name_native }})</span>
+      <p class="muted">{% include tx.html en=p.position vi=p.position_vi %} · {% include tx.html en=p.affiliation vi=p.affiliation_vi %} · {% include tx.html en=p.location vi=p.location_vi %}</p>
     </div>
     {% include social.html %}
   </div>
-  <div class="container footer-bottom muted">© {{ site.time | date: "%Y" }} {{ p.name }} · Last updated {{ site.time | date: "%B %-d, %Y" }}</div>
+  <div class="container footer-bottom muted">© {{ site.time | date: "%Y" }} {{ p.name }} · {% include t.html k="last_updated" %} {{ site.time | date: "%Y-%m-%d" }}</div>
 </footer>

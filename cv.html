@@ -1,31 +1,33 @@
 ---
 layout: page
 title: Curriculum Vitae
+title_vi: Lý lịch khoa học
 permalink: /cv/
 description: Education, appointments, research grants, publications and academic service.
+description_vi: Quá trình đào tạo, công tác, đề tài nghiên cứu, công bố khoa học và hoạt động học thuật.
 ---
 {%- assign cv = site.data.cv -%}
 {%- assign p = site.data.profile -%}
-{% if p.cv_pdf and p.cv_pdf != "" %}<p class="reveal"><a class="btn btn-primary" href="{{ p.cv_pdf | relative_url }}"><i class="fa-solid fa-file-arrow-down"></i> Download PDF</a></p>{% endif %}
+{% if p.cv_pdf and p.cv_pdf != "" %}<p class="reveal"><a class="btn btn-primary" href="{{ p.cv_pdf | relative_url }}"><i class="fa-solid fa-file-arrow-down"></i> {% include t.html k="download_pdf" %}</a></p>{% endif %}
 
-{% if cv.education.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Education</h2>
-<dl class="cv-list">{% for e in cv.education %}<dt>{{ e.period }}</dt><dd><strong>{{ e.degree }}</strong>, {{ e.institution }}{% if e.details and e.details != "" %}<div class="muted">{{ e.details }}</div>{% endif %}</dd>{% endfor %}</dl></section>{% endif %}
+{% if cv.education.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="education" %}</h2>
+<dl class="cv-list">{% for e in cv.education %}<dt>{% include tx.html en=e.period vi=e.period_vi %}</dt><dd><strong>{% include tx.html en=e.degree vi=e.degree_vi %}</strong>, {% include tx.html en=e.institution vi=e.institution_vi %}{% if e.details and e.details != "" %}<div class="muted">{% include tx.html en=e.details vi=e.details_vi %}</div>{% endif %}</dd>{% endfor %}</dl></section>{% endif %}
 
-{% if cv.experience.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Appointments &amp; Experience</h2>
-<dl class="cv-list">{% for e in cv.experience %}<dt>{{ e.period }}</dt><dd><strong>{{ e.title }}</strong>, {{ e.organization }}{% if e.details and e.details != "" %}<div class="muted">{{ e.details | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}</dd>{% endfor %}</dl></section>{% endif %}
+{% if cv.experience.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="experience" %}</h2>
+<dl class="cv-list">{% for e in cv.experience %}<dt>{% include tx.html en=e.period vi=e.period_vi %}</dt><dd><strong>{% include tx.html en=e.title vi=e.title_vi %}</strong>, {% include tx.html en=e.organization vi=e.organization_vi %}{% if e.details and e.details != "" %}<div class="muted">{% include tx.html en=e.details vi=e.details_vi mdi=true %}</div>{% endif %}</dd>{% endfor %}</dl></section>{% endif %}
 
-{% if cv.grants.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Research Grants</h2>
-<dl class="cv-list">{% for g in cv.grants %}<dt>{{ g.period }}</dt><dd>{{ g.title }}<div class="muted">{{ g.role }}{% if g.funding and g.funding != "" %} · {{ g.funding }}{% endif %}</div></dd>{% endfor %}</dl></section>{% endif %}
+{% if cv.grants.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="grants" %}</h2>
+<dl class="cv-list">{% for g in cv.grants %}<dt>{{ g.period }}</dt><dd>{{ g.title }}<div class="muted">{% include tx.html en=g.role vi=g.role_vi %}{% if g.funding and g.funding != "" %} · {% include tx.html en=g.funding vi=g.funding_vi %}{% endif %}</div></dd>{% endfor %}</dl></section>{% endif %}
 
-<section class="sec reveal"><h2 class="h-sec">Publications</h2>
+<section class="sec reveal"><h2 class="h-sec">{% include t.html k="publications" %}</h2>
 {% include stats.html %}
-<p><a class="more" href="{{ '/publications/' | relative_url }}">Full, searchable publication list <i class="fa-solid fa-arrow-right"></i></a></p></section>
+<p><a class="more" href="{{ '/publications/' | relative_url }}">{% include t.html k="full_pub_list" %} <i class="fa-solid fa-arrow-right"></i></a></p></section>
 
-{% if cv.awards.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Awards &amp; Honors</h2>
-<dl class="cv-list">{% for a in cv.awards %}<dt>{{ a.year }}</dt><dd>{{ a.title | markdownify | remove: '<p>' | remove: '</p>' }}</dd>{% endfor %}</dl></section>{% endif %}
+{% if cv.awards.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="awards" %}</h2>
+<dl class="cv-list">{% for a in cv.awards %}<dt>{{ a.year }}</dt><dd>{% include tx.html en=a.title vi=a.title_vi mdi=true %}</dd>{% endfor %}</dl></section>{% endif %}
 
-{% if cv.service.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Academic Service</h2>
-<ul class="plain-list">{% for s in cv.service %}<li>{{ s.text | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul></section>{% endif %}
+{% if cv.service.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="service" %}</h2>
+<ul class="plain-list">{% for s in cv.service %}<li>{% include tx.html en=s.text vi=s.text_vi mdi=true %}</li>{% endfor %}</ul></section>{% endif %}
 
-{% if cv.skills.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Skills</h2>
-<dl class="cv-list">{% for s in cv.skills %}<dt>{{ s.category }}</dt><dd>{{ s.items }}</dd>{% endfor %}</dl></section>{% endif %}
+{% if cv.skills.size > 0 %}<section class="sec reveal"><h2 class="h-sec">{% include t.html k="skills" %}</h2>
+<dl class="cv-list">{% for s in cv.skills %}<dt>{% include tx.html en=s.category vi=s.category_vi %}</dt><dd>{% include tx.html en=s.items vi=s.items_vi %}</dd>{% endfor %}</dl></section>{% endif %}

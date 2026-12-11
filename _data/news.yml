@@ -1,7 +1,10 @@
 news:
-  - date: 2026-12-10
-    text: "Academic homepage launched. Recently accepted: two papers at **EAI AICON 2026** (VI-MSASar, ViSAQA), **DART-VTC** at **PACLIC 40**, and a paper at **FAIR 2026**."
-  - date: 2026-08-28
-    text: "**ViSportSent** published in **IEEE Access**, vol. 14."
-  - date: 2026-02-13
-    text: "Paper on Vietnamese language detection published in **PLOS ONE**."
+- date: 2026-12-10
+  text: 'Academic homepage launched. Recently accepted: two papers at **EAI AICON 2026** (VI-MSASar, ViSAQA), **DART-VTC** at **PACLIC 40**, and a paper at **FAIR 2026**.'
+  text_vi: 'Ra mắt trang web cá nhân. Các bài mới được chấp nhận: hai bài tại **EAI AICON 2026** (VI-MSASar, ViSAQA), **DART-VTC** tại **PACLIC 40** và một bài tại **FAIR 2026**.'
+- date: 2026-08-28
+  text: '**ViSportSent** published in **IEEE Access**, vol. 14.'
+  text_vi: '**ViSportSent** được xuất bản trên **IEEE Access**, tập 14.'
+- date: 2026-02-13
+  text: Paper on Vietnamese language detection published in **PLOS ONE**.
+  text_vi: Bài báo về nhận diện tiếng Việt được xuất bản trên **PLOS ONE**.

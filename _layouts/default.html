@@ -18,6 +18,9 @@
     (function () {
       var t = localStorage.getItem('theme') || 'light';
       document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en');
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.setAttribute('lang', l);
     })();
   </script>
 </head>
@@ -28,9 +31,9 @@
   {% else %}
   <section class="page-hero">
     <div class="container">
-      <p class="eyebrow">{{ p.title_prefix }} {{ p.name }} · {{ p.affiliation }}</p>
-      <h1 class="page-title">{{ page.title }}</h1>
-      {% if page.description %}<p class="page-desc">{{ page.description }}</p>{% endif %}
+      <p class="eyebrow">{% include tx.html en=p.title_prefix vi=p.title_prefix_vi %} {% include tx.html en=p.name vi=p.name_native %} · {% include tx.html en=p.affiliation vi=p.affiliation_vi %}</p>
+      <h1 class="page-title">{% include tx.html en=page.title vi=page.title_vi %}</h1>
+      {% if page.description %}<p class="page-desc">{% include tx.html en=page.description vi=page.description_vi %}</p>{% endif %}
     </div>
   </section>
   <main class="container page-main">

@@ -1,43 +1,61 @@
 projects:
-  - title: Text classification for user feedback at an electrical-products enterprise
-    period: "2025"
-    role: Principal Investigator
-    funding: Institutional research grant
-    kind: research
-    url: ""
-    summary: Applying text classification models to classify customer feedback for a Vietnamese electrical-products manufacturer.
-  - title: Chinese–Vietnamese bilingual corpora from subtitle websites for machine translation
-    period: 2024 – 2025
-    role: Principal Investigator
-    funding: Institutional research grant
-    kind: research
-    url: ""
-    summary: Methods for collecting and aligning Chinese–Vietnamese parallel text from subtitle websites (Netflix, TED), released as the CV-NetFlix and CV-TED corpora.
-  - title: Question generation for Vietnamese text based on syntax and semantics
-    period: 2022 – 2023
-    role: Principal Investigator
-    funding: Institutional research grant
-    kind: research
-    url: ""
-    summary: Generating questions from Vietnamese text with syntactic parsing and shallow semantic analysis.
-  - title: Automatic question answering for postgraduate admission counselling
-    period: 2019 – 2020
-    role: Key member
-    funding: City-level project (HCMC Youth Union Science Incubator Program)
-    kind: research
-    url: ""
-    summary: A closed-domain QA system for postgraduate admissions at HCMC University of Food Industry; produced the HUFI-PostGrad corpus.
-  - title: Trungtamduocpham pharmaceutical e-commerce platform
-    period: 2023 – 2024
-    role: Leader, Database & API team
-    funding: ConnectPharm Company
-    kind: application
-    url: https://trungtamduocpham.com/
-    summary: Database design and system-integration APIs for a pharmaceutical e-commerce marketplace.
-  - title: Student management software for labour-export training
-    period: ""
-    role: Project leader
-    funding: Hoang Minh Company
-    kind: application
-    url: ""
-    summary: Management software for trainees in an overseas-employment programme.
+- title: Text classification for user feedback at an electrical-products enterprise
+  period: '2025'
+  role: Principal Investigator
+  funding: Institutional research grant
+  kind: research
+  url: ''
+  summary: Applying text classification models to classify customer feedback for a Vietnamese electrical-products manufacturer.
+  summary_vi: Ứng dụng các mô hình phân lớp văn bản để phân loại phản hồi khách hàng tại một doanh nghiệp sản xuất thiết bị điện.
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Chinese–Vietnamese bilingual corpora from subtitle websites for machine translation
+  period: 2024 – 2025
+  role: Principal Investigator
+  funding: Institutional research grant
+  kind: research
+  url: ''
+  summary: Methods for collecting and aligning Chinese–Vietnamese parallel text from subtitle websites (Netflix, TED), released as the CV-NetFlix and CV-TED corpora.
+  summary_vi: Phương pháp thu thập và gióng hàng văn bản song ngữ Hoa–Việt từ các trang phụ đề (Netflix, TED), công bố thành kho ngữ liệu CV-NetFlix và CV-TED.
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Question generation for Vietnamese text based on syntax and semantics
+  period: 2022 – 2023
+  role: Principal Investigator
+  funding: Institutional research grant
+  kind: research
+  url: ''
+  summary: Generating questions from Vietnamese text with syntactic parsing and shallow semantic analysis.
+  summary_vi: Phát sinh câu hỏi từ văn bản tiếng Việt dựa trên phân tích cú pháp và ngữ nghĩa nông.
+  role_vi: Chủ nhiệm đề tài
+  funding_vi: Đề tài cấp cơ sở
+- title: Automatic question answering for postgraduate admission counselling
+  period: 2019 – 2020
+  role: Key member
+  funding: City-level project (HCMC Youth Union Science Incubator Program)
+  kind: research
+  url: ''
+  summary: A closed-domain QA system for postgraduate admissions at HCMC University of Food Industry; produced the HUFI-PostGrad corpus.
+  summary_vi: Hệ thống hỏi đáp miền đóng tư vấn tuyển sinh sau đại học tại Trường ĐH Công nghiệp Thực phẩm TP.HCM; tạo ra kho ngữ liệu HUFI-PostGrad.
+  role_vi: Thành viên chính
+  funding_vi: Đề tài cấp thành phố (Vườn ươm Sáng tạo KH&CN trẻ, Thành Đoàn TP.HCM)
+- title: Trungtamduocpham pharmaceutical e-commerce platform
+  period: 2023 – 2024
+  role: Leader, Database & API team
+  funding: ConnectPharm Company
+  kind: application
+  url: https://trungtamduocpham.com/
+  summary: Database design and system-integration APIs for a pharmaceutical e-commerce marketplace.
+  summary_vi: Thiết kế cơ sở dữ liệu và API kết nối hệ thống cho sàn thương mại điện tử dược phẩm.
+  role_vi: Trưởng nhóm Cơ sở dữ liệu và API
+  funding_vi: Công ty ConnectPharm
+- title: Student management software for labour-export training
+  period: ''
+  role: Project leader
+  funding: Hoang Minh Company
+  kind: application
+  url: ''
+  summary: Management software for trainees in an overseas-employment programme.
+  summary_vi: Phần mềm quản lý học viên trong chương trình xuất khẩu lao động.
+  role_vi: Trưởng dự án
+  funding_vi: Công ty Hoàng Minh

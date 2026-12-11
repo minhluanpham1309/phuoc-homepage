@@ -1,8 +1,10 @@
 ---
 layout: page
 title: Publications
+title_vi: Công bố khoa học
 permalink: /publications/
 description: Journal articles, conference papers and national publications, numbered by venue type in chronological order.
+description_vi: Bài báo tạp chí, hội nghị quốc tế và trong nước, đánh số theo loại hình và thứ tự thời gian.
 ---
 {% assign pubs = site.data.publications.publications | sort: "year" | reverse %}
 {% assign nj = pubs | where: "type", "journal" | size %}
@@ -11,16 +13,16 @@ description: Journal articles, conference papers and national publications, numb
 {% assign no = pubs.size | minus: nj | minus: nc | minus: nn %}
 {% assign groups = pubs | group_by: "year" %}
 <div class="toolbar reveal">
-  <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="pub-search" type="search" placeholder="Search title, author, venue, year…"></div>
+  <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="pub-search" type="search" placeholder="Search title, author, venue, year…" data-ph-en="Search title, author, venue, year…" data-ph-vi="Tìm theo tên bài, tác giả, nơi đăng, năm…"></div>
   <div class="filter">
-    <button class="chip active" data-filter="all">All <span>{{ pubs.size }}</span></button>
-    {% if nj > 0 %}<button class="chip" data-filter="journal">Journal <span>{{ nj }}</span></button>{% endif %}
-    {% if nc > 0 %}<button class="chip" data-filter="conference">Conference <span>{{ nc }}</span></button>{% endif %}
-    {% if nn > 0 %}<button class="chip" data-filter="national">National <span>{{ nn }}</span></button>{% endif %}
-    <button class="chip chip-idx" data-index="scie">SCIE only</button>
+    <button class="chip active" data-filter="all">{% include t.html k="all" %} <span>{{ pubs.size }}</span></button>
+    {% if nj > 0 %}<button class="chip" data-filter="journal">{% include t.html k="t_journal" %} <span>{{ nj }}</span></button>{% endif %}
+    {% if nc > 0 %}<button class="chip" data-filter="conference">{% include t.html k="t_conference" %} <span>{{ nc }}</span></button>{% endif %}
+    {% if nn > 0 %}<button class="chip" data-filter="national">{% include t.html k="t_national" %} <span>{{ nn }}</span></button>{% endif %}
+    <button class="chip chip-idx" data-index="scie">{% include t.html k="scie_only" %}</button>
   </div>
 </div>
-<p class="legend-line muted">Labels: <b>J</b> journal · <b>C</b> international conference · <b>N</b> national (Vietnam). <sup class="corr">*</sup> corresponding author.</p>
+<p class="legend-line muted">{% include t.html k="pub_legend" %}</p>
 {% assign kj = nj %}{% assign kc = nc %}{% assign kn = nn %}{% assign ko = no %}
 {% for g in groups %}
 <div class="year-group">
@@ -40,4 +42,4 @@ description: Journal articles, conference papers and national publications, numb
   </ol>
 </div>
 {% endfor %}
-<p class="muted empty-msg" hidden>No publications match.</p>
+<p class="muted empty-msg" hidden>{% include t.html k="no_match" %}</p>

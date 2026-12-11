@@ -1,0 +1,91 @@
+# Từ điển giao diện song ngữ (en / vi)
+nav_about: { en: About, vi: Giới thiệu }
+nav_publications: { en: Publications, vi: Công bố }
+nav_datasets: { en: Datasets, vi: Dữ liệu }
+nav_projects: { en: Projects, vi: Đề tài }
+nav_students: { en: Students, vi: Học viên }
+nav_service: { en: Service, vi: Hoạt động }
+nav_cv: { en: CV, vi: Lý lịch }
+nav_news: { en: News, vi: Tin tức }
+biography: { en: Biography, vi: Tiểu sử }
+glance: { en: Research at a Glance, vi: Tổng quan nghiên cứu }
+selected_pubs: { en: Selected Publications, vi: Công bố tiêu biểu }
+news: { en: News, vi: Tin tức }
+full_list: { en: Full list, vi: Xem tất cả }
+all_news: { en: All news, vi: Tất cả tin }
+corresponding: { en: Corresponding author., vi: Tác giả liên hệ. }
+abstract_lbl: { en: Abstract—, vi: Tóm tắt— }
+index_terms: { en: Index Terms—, vi: Từ khóa— }
+btn_pubs: { en: Publications, vi: Công bố }
+btn_datasets: { en: Datasets, vi: Dữ liệu }
+btn_cv: { en: CV, vi: Lý lịch }
+tdtu_profile: { en: TDTU profile, vi: Hồ sơ TDTU }
+# Table 1 / Figure 1
+table1: { en: "Table 1.", vi: "Bảng 1." }
+table1_cap: { en: Publication summary, vi: Thống kê công bố }
+category: { en: Category, vi: Loại }
+count: { en: Count, vi: Số lượng }
+row_scie: { en: "Journal articles, SCIE-indexed", vi: "Bài tạp chí thuộc SCIE" }
+row_other: { en: "Journal articles, other (Scopus / ESCI / ACL)", vi: "Bài tạp chí khác (Scopus / ESCI / ACL)" }
+row_conf: { en: International conference papers, vi: Bài hội nghị quốc tế }
+row_nat: { en: "National journals & conferences (Vietnam)", vi: Tạp chí và hội nghị trong nước }
+row_total: { en: Total publications, vi: Tổng số công bố }
+row_ds: { en: "Open corpora & datasets released", vi: Kho ngữ liệu mở đã công bố }
+fig1: { en: "Figure 1.", vi: "Hình 1." }
+fig1_cap: { en: Publications per year by venue type., vi: Số công bố theo năm và loại hình. }
+lg_journal: { en: Journal, vi: Tạp chí }
+lg_conf: { en: Int. conference, vi: Hội nghị quốc tế }
+lg_nat: { en: National, vi: Trong nước }
+lg_x: { en: "x-axis: year", vi: "trục hoành: năm" }
+# publication entry
+t_journal: { en: Journal, vi: Tạp chí }
+t_conference: { en: Conference, vi: Hội nghị }
+t_national: { en: National, vi: Trong nước }
+t_other: { en: Other, vi: Khác }
+st_accepted: { en: Accepted, vi: Đã chấp nhận }
+abstract: { en: Abstract, vi: Tóm tắt }
+data: { en: Data, vi: Dữ liệu }
+copy: { en: Copy, vi: Sao chép }
+search_ph: { en: "Search title, author, venue, year…", vi: "Tìm theo tên bài, tác giả, nơi đăng, năm…" }
+all: { en: All, vi: Tất cả }
+scie_only: { en: SCIE only, vi: Chỉ SCIE }
+pub_legend: { en: "Labels: J journal · C international conference · N national (Vietnam). * corresponding author.", vi: "Ký hiệu: J tạp chí · C hội nghị quốc tế · N trong nước. * tác giả liên hệ." }
+no_match: { en: No publications match., vi: Không có công bố phù hợp. }
+# datasets
+access: { en: Access, vi: Tải về }
+forthcoming: { en: Forthcoming, vi: Sắp công bố }
+please_cite: { en: Please cite, vi: Vui lòng trích dẫn }
+# projects
+research_projects: { en: Research Projects, vi: Đề tài nghiên cứu }
+app_projects: { en: Application Projects, vi: Dự án ứng dụng }
+# students
+phd_students: { en: Ph.D. students, vi: Nghiên cứu sinh }
+ms_grad: { en: M.Sc. graduated, vi: Thạc sĩ đã bảo vệ }
+ms_on: { en: M.Sc. in progress, vi: Học viên đang thực hiện }
+doctoral: { en: Doctoral Students, vi: Nghiên cứu sinh }
+masters: { en: "Master's Students", vi: Học viên cao học }
+student: { en: Student, vi: Họ tên }
+diss_topic: { en: Dissertation topic, vi: Đề tài luận án }
+thesis_topic: { en: Thesis topic, vi: Đề tài luận văn }
+institution: { en: Institution, vi: Cơ sở đào tạo }
+status: { en: Status, vi: Tình trạng }
+in_progress: { en: In progress, vi: Đang thực hiện }
+graduated: { en: Graduated, vi: Đã bảo vệ }
+# service
+pc: { en: Program Committee Member, vi: Thành viên Ban chương trình }
+jrev: { en: Journal Reviewer, vi: Phản biện tạp chí }
+crev: { en: Conference Reviewer, vi: Phản biện hội nghị }
+admin: { en: Academic Administration, vi: Công tác quản lý }
+# cv
+education: { en: Education, vi: Quá trình đào tạo }
+experience: { en: "Appointments & Experience", vi: Quá trình công tác }
+grants: { en: Research Grants, vi: Đề tài nghiên cứu }
+publications: { en: Publications, vi: Công bố khoa học }
+full_pub_list: { en: "Full, searchable publication list", vi: Danh sách công bố đầy đủ }
+awards: { en: "Awards & Honors", vi: Giải thưởng }
+service: { en: Academic Service, vi: Hoạt động học thuật }
+skills: { en: Skills, vi: Kỹ năng }
+download_pdf: { en: Download PDF, vi: Tải PDF }
+# footer
+last_updated: { en: Last updated, vi: Cập nhật lần cuối }
+glance_note: { en: "Supervision and funding:", vi: "Hướng dẫn và đề tài:" }

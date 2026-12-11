@@ -5,141 +5,165 @@ students:
   status: Ongoing
   year: ''
   thesis: Optimizing deep learning-based systems for medical applications with enhanced explainability (xAI)
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Lữ Thị Cẩm Tú
   level: phd
   institution: Ho Chi Minh City University of Industry and Trade
   status: Ongoing
   year: ''
   thesis: Research on an Explainable Depression Detection Method Using Multimodal Data
+  institution_vi: Trường ĐH Công Thương TP.HCM
 - name: Huỳnh Thị Vy Hạ
   level: phd
   institution: Lac Hong University
   status: Ongoing
   year: ''
   thesis: Representation learning and fusion of spatial–semantic information with knowledge reasoning for explainable tourism recommendation
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Lữ Thị Kim Phụng
   level: phd
   institution: Ton Duc Thang University
   status: Ongoing
   year: ''
   thesis: A Knowledge-Enhanced Large Language Model Framework for Explainable Multi-Label Classification of Educational Feedback
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Võ Quốc Tuấn
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2021'
   thesis: Social emotion analysis for Phan Thiet University
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Taymany Bounnhalith
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2021'
   thesis: Initialization of bilingual Vietnamese - Laos and application in machine translation
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Bùi Vũ Vĩnh
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2022'
   thesis: Initialize data for the automatic response system about Nha Trang tourism
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Nguyễn Thị Hồng Yến
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2022'
   thesis: Research chatbot models and apply them to general admission consulting
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Nguyễn Phục Nghi
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2024'
   thesis: Creating a Chinese-Vietnamese bilingual corpus and applying it in neural machine translation
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Trần Thị Thu Thuý
   level: master
   institution: Ho Chi Minh City University of Industry and Trade
   status: Graduated
   year: '2024'
   thesis: Building an automatic response system for the Training Department at Ho Chi Minh City University of Industry and Trade
+  institution_vi: Trường ĐH Công Thương TP.HCM
 - name: Nguyễn Văn Trọng
   level: master
   institution: Lac Hong University
   status: Graduated
   year: '2025'
   thesis: Building an automatic question and answer application in the ceramic field
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Trần Đào Minh Hải
   level: master
   institution: Lac Hong University
   status: Graduated
   year: '2026'
   thesis: Using deep learning models to detect anti-state information on social networks
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Nguyễn Thanh Hiền
   level: master
   institution: Lac Hong University
   status: Graduated
   year: '2026'
   thesis: Research on deep learning models for multi-modal emotion analysis problem in identifying the risk of school violence
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Võ Khánh Linh
   level: master
   institution: University of Science, VNU-HCM
   status: Graduated
   year: '2026'
   thesis: Research on handwriting recognition model for Vietnamese documents
+  institution_vi: Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM
 - name: Huỳnh Thị Vy Hạ
   level: master
   institution: Lac Hong University
   status: Graduated
   year: '2026'
   thesis: Suggesting tourist destinations from post-merger boundary data in Vietnam using multi-modal deep learning
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Trần Quốc Vương
   level: master
   institution: Lac Hong University
   status: Graduated
   year: '2026'
   thesis: Deep learning models for disease diagnosis support from clinical data
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Trần Kỳ Anh
   level: master
   institution: Ton Duc Thang University
   status: Graduated
   year: '2026'
   thesis: Building a Mental Health Counseling System Using Large Language Models Combined with Multi-layer Sentiment Analysis
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Trần Tam Khôi
   level: master
   institution: Ton Duc Thang University
   status: Ongoing
   year: ''
   thesis: Research and Development of deep learning models for aspect based sentiment analysis
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Nguyễn Hoàng Phong
   level: master
   institution: Ton Duc Thang University
   status: Ongoing
   year: ''
   thesis: Research and Development of a Transformer and Contrastive learning-based approach for multimodal aspect-based sentiment analysis of tourism data
+  institution_vi: Trường ĐH Tôn Đức Thắng
 - name: Nguyễn Hữu Dung
   level: master
   institution: HCMC University of Education
   status: Graduated
   year: '2026'
   thesis: An automatic question answering application for student affairs at HUIT using deep learning models
+  institution_vi: Trường ĐH Sư phạm TP.HCM
 - name: Phạm Minh Luân
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
   thesis: Cross-lingual multimodal sentiment analysis for hotel and restaurant services
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Nguyễn Minh Phúc
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
   thesis: Personalized learning-path recommendation for IT students based on knowledge graphs and knowledge tracing
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Phạm Huỳnh Yến Trinh
   level: master
   institution: Lac Hong University
   status: Ongoing
   year: ''
   thesis: Question answering on tourism and history of Southern Vietnam
+  institution_vi: Trường ĐH Lạc Hồng
 - name: Lâm Văn Tư
   level: master
   institution: HCMC University of Industry and Trade
   status: Ongoing
   year: ''
   thesis: Early warning of academically at-risk students with personalized support recommendations using machine learning
+  institution_vi: Trường ĐH Công Thương TP.HCM

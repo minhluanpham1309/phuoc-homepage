@@ -1,73 +1,97 @@
 datasets:
-  - name: CV-Conversation
-    area: Machine translation
-    description: Chinese–Vietnamese conversational bilingual corpus.
-    url: https://drive.google.com/drive/folders/1zH5yd6k8Fe_YUqlpnakm7pOMYaZF9b8V
-    cite: "P. Tran, D. Dinh, L. H. B. Nguyen. Word Re-Segmentation in Chinese–Vietnamese Machine Translation. ACM TALLIP, 2016; and P. Tran, D. Dinh, H. T. Nguyen. A Character Level Based and Word Level Based Approach for Chinese–Vietnamese Machine Translation. Computational Intelligence and Neuroscience, 2016."
-    doi: 10.1145/2988237
-  - name: CV-Glosbe
-    area: Machine translation
-    description: Chinese–Vietnamese bilingual corpus collected from the Glosbe multilingual website.
-    url: https://drive.google.com/drive/folders/1QFWP98zF4Rd7aE9FxZtSaItW48SteNLW
-    cite: "P. Tran, T. Nguyen, D. H. Vu, H.-A. Tran, B. Vo. A Method of Chinese–Vietnamese Bilingual Corpus Construction for Machine Translation. IEEE Access, 2022."
-    doi: 10.1109/ACCESS.2022.3186978
-  - name: CV-NetFlix
-    area: Machine translation
-    description: Chinese–Vietnamese bilingual corpus built from Netflix subtitles.
-    url: https://drive.google.com/drive/folders/1wAAmjdf0x_BsxkjDPV8zNcAgwH5_SsjK
-    cite: "P.-N. Nguyen, P. Tran. Constructing a Chinese–Vietnamese Bilingual Corpus from Subtitle Websites. IJIIDS, 16(4), 2024."
-    doi: 10.1504/IJIIDS.2024.141748
-  - name: CV-TED
-    area: Machine translation
-    description: Chinese–Vietnamese bilingual corpus built from TED Talks.
-    url: https://drive.google.com/drive/folders/1voQZ_7O86ru7OCcfEP45wV5HOq1xx-Ls
-    cite: "P. Tran, P.-N. Nguyen, D.-T. Truong. Building Chinese–Vietnamese Bilingual Corpus from TED Talks. ICIC Express Letters, Part B, 16(7), 2025."
-    doi: ""
-  - name: HUFI-PostGrad
-    area: Question answering
-    description: Closed-domain QA corpus for postgraduate admission counselling at HCMC University of Industry and Trade.
-    url: https://drive.google.com/drive/folders/17_qwAoAjwE1XmgUw0cyv_5OtJnfrAUUm
-    cite: "P. Tran, D. Nguyen, H.-A. Tran, T. Nguyen, T. Tran. Building a Closed-Domain Question Answering System for a Low-Resource Language. ACM TALLIP, 2023."
-    doi: 10.1145/3566123
-  - name: Vietnamese-Tourism QA
-    area: Question answering
-    description: Forthcoming.
-    url: ""
-    cite: ""
-    doi: ""
-  - name: Vietnamese Law QA
-    area: Question answering
-    description: Forthcoming.
-    url: ""
-    cite: ""
-    doi: ""
-  - name: Unilever Comments
-    area: Text classification
-    description: Vietnamese sentiment corpus of user comments about Unilever products.
-    url: https://drive.google.com/file/d/1xebmGDab1WhEIWrTqV3HHBNhuVl35o8m/view
-    cite: "N. T. T. Duy, T. T. Phước, T. T. Trâm, V. Q. Tuấn. Sử dụng mô hình BERT để phân tích thái độ người dùng qua các bình luận. Tạp chí Khoa học Trường ĐHSP TP.HCM, 2023."
-    doi: ""
-  - name: Vietnam News (3 sources)
-    area: Text classification
-    description: Large-scale Vietnamese news classification corpus from three news websites.
-    url: https://huggingface.co/datasets/BaoNhan/Vietnam_News_3_Sources
-    cite: "B. N. Chau, D. Duong, P. Tran. A Large-Scale Vietnamese News Dataset for Text Classification: Construction and Evaluation. IEEE Access, 2026."
-    doi: 10.1109/ACCESS.2026.3711994
-  - name: HCMC Hotel Reviews
-    area: Text classification
-    description: Aspect-level sentiment corpus of hotel reviews in Ho Chi Minh City.
-    url: https://github.com/tamkhojj/AC-BiLSTM
-    cite: "T. K. Tran, P. Tran. Aspect-Based Sentiment Analysis in Ho Chi Minh City Hotel Reviews Using Aspect-Conditioned BiLSTM With Cross-Aspect Attention and Ordinal Regression. IEEE Access, 2026."
-    doi: 10.1109/ACCESS.2026.3671083
-  - name: ViSportSent
-    area: Text classification
-    description: Vietnamese football community comments for sentiment analysis.
-    url: https://huggingface.co/datasets/LHUThacSi/ViSportSent
-    cite: "M.-L. Pham, P. Nguyen, P. Tran. ViSportSent: A Single-Club Vietnamese Football Sentiment Dataset With Hybrid LLM–Human Annotation and Transformer Benchmarks. IEEE Access, 2026."
-    doi: 10.1109/ACCESS.2026.3728267
-  - name: ViFN
-    area: Text classification
-    description: Vietnamese fake news dataset.
-    url: https://github.com/huynhtuan0106/ViFN-Vietnamese_Fake_New_Datasets_Ver3
-    cite: "P. Tran, A.-T. Huynh. Fake News Detection System Using Deep Learning Models. IJICIC, 22(4), 2026."
-    doi: 10.24507/ijicic.22.04.917
+- name: CV-Conversation
+  area: Machine translation
+  description: Chinese–Vietnamese conversational bilingual corpus.
+  url: https://drive.google.com/drive/folders/1zH5yd6k8Fe_YUqlpnakm7pOMYaZF9b8V
+  cite: P. Tran, D. Dinh, L. H. B. Nguyen. Word Re-Segmentation in Chinese–Vietnamese Machine Translation. ACM TALLIP, 2016; and P. Tran, D. Dinh, H. T. Nguyen. A Character Level Based and Word Level Based Approach for Chinese–Vietnamese Machine Translation. Computational Intelligence and Neuroscience, 2016.
+  doi: 10.1145/2988237
+  area_vi: Dịch máy
+  description_vi: Kho ngữ liệu song ngữ Hoa–Việt dạng hội thoại.
+- name: CV-Glosbe
+  area: Machine translation
+  description: Chinese–Vietnamese bilingual corpus collected from the Glosbe multilingual website.
+  url: https://drive.google.com/drive/folders/1QFWP98zF4Rd7aE9FxZtSaItW48SteNLW
+  cite: P. Tran, T. Nguyen, D. H. Vu, H.-A. Tran, B. Vo. A Method of Chinese–Vietnamese Bilingual Corpus Construction for Machine Translation. IEEE Access, 2022.
+  doi: 10.1109/ACCESS.2022.3186978
+  area_vi: Dịch máy
+  description_vi: Kho ngữ liệu song ngữ Hoa–Việt thu thập từ trang đa ngữ Glosbe.
+- name: CV-NetFlix
+  area: Machine translation
+  description: Chinese–Vietnamese bilingual corpus built from Netflix subtitles.
+  url: https://drive.google.com/drive/folders/1wAAmjdf0x_BsxkjDPV8zNcAgwH5_SsjK
+  cite: P.-N. Nguyen, P. Tran. Constructing a Chinese–Vietnamese Bilingual Corpus from Subtitle Websites. IJIIDS, 16(4), 2024.
+  doi: 10.1504/IJIIDS.2024.141748
+  area_vi: Dịch máy
+  description_vi: Kho ngữ liệu song ngữ Hoa–Việt xây dựng từ phụ đề Netflix.
+- name: CV-TED
+  area: Machine translation
+  description: Chinese–Vietnamese bilingual corpus built from TED Talks.
+  url: https://drive.google.com/drive/folders/1voQZ_7O86ru7OCcfEP45wV5HOq1xx-Ls
+  cite: P. Tran, P.-N. Nguyen, D.-T. Truong. Building Chinese–Vietnamese Bilingual Corpus from TED Talks. ICIC Express Letters, Part B, 16(7), 2025.
+  doi: ''
+  area_vi: Dịch máy
+  description_vi: Kho ngữ liệu song ngữ Hoa–Việt xây dựng từ TED Talks.
+- name: HUFI-PostGrad
+  area: Question answering
+  description: Closed-domain QA corpus for postgraduate admission counselling at HCMC University of Industry and Trade.
+  url: https://drive.google.com/drive/folders/17_qwAoAjwE1XmgUw0cyv_5OtJnfrAUUm
+  cite: P. Tran, D. Nguyen, H.-A. Tran, T. Nguyen, T. Tran. Building a Closed-Domain Question Answering System for a Low-Resource Language. ACM TALLIP, 2023.
+  doi: 10.1145/3566123
+  area_vi: Hỏi đáp tự động
+  description_vi: Kho ngữ liệu hỏi đáp miền đóng về tư vấn tuyển sinh sau đại học tại Trường ĐH Công Thương TP.HCM.
+- name: Vietnamese-Tourism QA
+  area: Question answering
+  description: Forthcoming.
+  url: ''
+  cite: ''
+  doi: ''
+  area_vi: Hỏi đáp tự động
+  description_vi: Sắp công bố.
+- name: Vietnamese Law QA
+  area: Question answering
+  description: Forthcoming.
+  url: ''
+  cite: ''
+  doi: ''
+  area_vi: Hỏi đáp tự động
+  description_vi: Sắp công bố.
+- name: Unilever Comments
+  area: Text classification
+  description: Vietnamese sentiment corpus of user comments about Unilever products.
+  url: https://drive.google.com/file/d/1xebmGDab1WhEIWrTqV3HHBNhuVl35o8m/view
+  cite: N. T. T. Duy, T. T. Phước, T. T. Trâm, V. Q. Tuấn. Sử dụng mô hình BERT để phân tích thái độ người dùng qua các bình luận. Tạp chí Khoa học Trường ĐHSP TP.HCM, 2023.
+  doi: ''
+  area_vi: Phân lớp văn bản
+  description_vi: Kho ngữ liệu cảm xúc tiếng Việt từ bình luận về sản phẩm Unilever.
+- name: Vietnam News (3 sources)
+  area: Text classification
+  description: Large-scale Vietnamese news classification corpus from three news websites.
+  url: https://huggingface.co/datasets/BaoNhan/Vietnam_News_3_Sources
+  cite: 'B. N. Chau, D. Duong, P. Tran. A Large-Scale Vietnamese News Dataset for Text Classification: Construction and Evaluation. IEEE Access, 2026.'
+  doi: 10.1109/ACCESS.2026.3711994
+  area_vi: Phân lớp văn bản
+  description_vi: Kho ngữ liệu phân lớp tin tức tiếng Việt quy mô lớn từ ba trang báo điện tử.
+- name: HCMC Hotel Reviews
+  area: Text classification
+  description: Aspect-level sentiment corpus of hotel reviews in Ho Chi Minh City.
+  url: https://github.com/tamkhojj/AC-BiLSTM
+  cite: T. K. Tran, P. Tran. Aspect-Based Sentiment Analysis in Ho Chi Minh City Hotel Reviews Using Aspect-Conditioned BiLSTM With Cross-Aspect Attention and Ordinal Regression. IEEE Access, 2026.
+  doi: 10.1109/ACCESS.2026.3671083
+  area_vi: Phân lớp văn bản
+  description_vi: Kho ngữ liệu cảm xúc theo khía cạnh từ đánh giá khách sạn tại TP.HCM.
+- name: ViSportSent
+  area: Text classification
+  description: Vietnamese football community comments for sentiment analysis.
+  url: https://huggingface.co/datasets/LHUThacSi/ViSportSent
+  cite: 'M.-L. Pham, P. Nguyen, P. Tran. ViSportSent: A Single-Club Vietnamese Football Sentiment Dataset With Hybrid LLM–Human Annotation and Transformer Benchmarks. IEEE Access, 2026.'
+  doi: 10.1109/ACCESS.2026.3728267
+  area_vi: Phân lớp văn bản
+  description_vi: Bình luận của cộng đồng bóng đá Việt Nam cho bài toán phân tích cảm xúc.
+- name: ViFN
+  area: Text classification
+  description: Vietnamese fake news dataset.
+  url: https://github.com/huynhtuan0106/ViFN-Vietnamese_Fake_New_Datasets_Ver3
+  cite: P. Tran, A.-T. Huynh. Fake News Detection System Using Deep Learning Models. IJICIC, 22(4), 2026.
+  doi: 10.24507/ijicic.22.04.917
+  area_vi: Phân lớp văn bản
+  description_vi: Bộ dữ liệu tin giả tiếng Việt.

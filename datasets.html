@@ -1,19 +1,21 @@
 ---
 layout: page
 title: Corpora & Datasets
+title_vi: Kho ngữ liệu & Bộ dữ liệu
 permalink: /datasets/
 description: Open corpora released by our group. Please cite the corresponding paper when you use them.
+description_vi: Các kho ngữ liệu mở do nhóm công bố. Vui lòng trích dẫn bài báo tương ứng khi sử dụng.
 ---
 {% assign ds = site.data.datasets.datasets | group_by: "area" %}
 {% for g in ds %}
-<section class="sec reveal">
-  <h2 class="h-sec">{{ g.name }}</h2>
+{% assign g0 = g.items | first %}<section class="sec reveal">
+  <h2 class="h-sec">{% include tx.html en=g.name vi=g0.area_vi %}</h2>
   <div class="ds-grid">
   {% for d in g.items %}
     <article class="ds-card{% if d.url == '' %} is-soon{% endif %}">
-      <header><h3>{{ d.name }}</h3>{% if d.url != '' %}<a class="lnk" href="{{ d.url }}"><i class="fa-solid fa-download"></i> Access</a>{% else %}<span class="tag tag-status">Forthcoming</span>{% endif %}</header>
-      <p>{{ d.description }}</p>
-      {% if d.cite and d.cite != '' %}<div class="cite"><span class="cite-lbl">Please cite</span>{{ d.cite }}{% if d.doi and d.doi != '' %} <a href="https://doi.org/{{ d.doi }}">doi:{{ d.doi }}</a>{% endif %}</div>{% endif %}
+      <header><h3>{{ d.name }}</h3>{% if d.url != '' %}<a class="lnk" href="{{ d.url }}"><i class="fa-solid fa-download"></i> {% include t.html k="access" %}</a>{% else %}<span class="tag tag-status">{% include t.html k="forthcoming" %}</span>{% endif %}</header>
+      <p>{% include tx.html en=d.description vi=d.description_vi %}</p>
+      {% if d.cite and d.cite != '' %}<div class="cite"><span class="cite-lbl">{% include t.html k="please_cite" %}</span>{{ d.cite }}{% if d.doi and d.doi != '' %} <a href="https://doi.org/{{ d.doi }}">doi:{{ d.doi }}</a>{% endif %}</div>{% endif %}
     </article>
   {% endfor %}
   </div>
