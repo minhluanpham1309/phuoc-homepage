@@ -1,0 +1,25 @@
+program_committees:
+  - name: International Conference on Computational Intelligence in Engineering Science (ICCIES)
+  - name: Asian Conference on Intelligent Information and Database Systems (ACIIDS)
+  - name: FISU Joint Conference on Artificial Intelligence
+  - name: National Conference on Fundamental and Applied IT Research (FAIR)
+  - name: National Conference "Selected Problems of Information and Communication Technology" (VNICT)
+journal_reviewer:
+  - name: ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP)
+  - name: IEEE Access
+  - name: Scientific Reports
+  - name: PeerJ Computer Science
+  - name: Natural Language Processing (Cambridge University Press)
+  - name: International Journal of Intelligent Information and Database Systems (IJIIDS)
+  - name: Vietnam Journal of Computer Science
+  - name: Discover Artificial Intelligence
+conference_reviewer:
+  - name: KSE
+  - name: RIVF
+  - name: CITA
+  - name: ACIIDS
+  - name: ICCIES
+  - name: FAIR
+administration:
+  - name: Assistant Dean, Faculty of Information Technology, Ton Duc Thang University (2017–2018, 2022–2024, 2025–present)
+  - name: Head of Information Systems Department, Faculty of Information Technology, Ton Duc Thang University

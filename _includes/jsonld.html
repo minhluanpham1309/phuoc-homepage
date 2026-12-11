@@ -11,6 +11,7 @@
   "jobTitle": {{ p.position | jsonify }},
   "affiliation": { "@type": "CollegeOrUniversity", "name": {{ p.affiliation | jsonify }}, "url": {{ p.affiliation_url | jsonify }} },
   "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "University of Science, VNU-HCM" }, { "@type": "CollegeOrUniversity", "name": "Ho Chi Minh City University of Education" }],
+  "worksFor": { "@type": "CollegeOrUniversity", "name": "Ton Duc Thang University" },
   {% if p.email and p.email != "" %}"email": {{ p.email | prepend: 'mailto:' | jsonify }},{% endif %}
   "knowsAbout": {{ p.interests | jsonify }},
   "sameAs": [{% assign first = true %}{% for l in p.links %}{% if l[1] and l[1] != "" %}{% unless first %}, {% endunless %}{{ l[1] | jsonify }}{% assign first = false %}{% endif %}{% endfor %}]

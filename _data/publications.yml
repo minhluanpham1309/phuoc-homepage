@@ -78,8 +78,8 @@ publications:
   indexing: Scopus
   status: Published
   selected: false
-  doi: ''
-  url: https://iccies.tdtu.edu.vn/2026/
+  doi: 10.1007/978-3-032-21625-0_7
+  url: https://doi.org/10.1007/978-3-032-21625-0_7
   pdf: ''
   code: ''
   dataset: ''
@@ -110,8 +110,8 @@ publications:
   indexing: Scopus
   status: Published
   selected: false
-  doi: ''
-  url: https://iccies.tdtu.edu.vn/2026/
+  doi: 10.1007/978-3-032-21625-0_8
+  url: https://link.springer.com/chapter/10.1007/978-3-032-21625-0_8
   pdf: ''
   code: ''
   dataset: ''
@@ -277,7 +277,7 @@ publications:
   venue_short: PACLIC 40
   year: 2026
   type: conference
-  indexing: ACL Anthology
+  indexing: ACL Anthology, CORE C
   status: Accepted
   selected: false
   doi: ''
@@ -655,6 +655,22 @@ publications:
   dataset: ''
   abstract: ''
   bibtex: ''
+- title: Exploring Neural Machine Translation on the Russian–Vietnamese Language Pair
+  authors: Thien Nguyen, Huu Nguyen, Phuoc Tran
+  venue: Advances in Intelligent Information Hiding and Multimedia Signal Processing, Smart Innovation, Systems and Technologies, vol. 212, Springer
+  venue_short: Springer SIST
+  year: 2021
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-981-33-6757-9_49
+  url: https://link.springer.com/chapter/10.1007/978-981-33-6757-9_49
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
 - title: Mixed-Level Neural Machine Translation
   authors: Thien Nguyen, Huu Nguyen, Phuoc Tran
   venue: Computational Intelligence and Neuroscience, vol. 2020, article ID 8859452
@@ -746,6 +762,38 @@ publications:
   selected: false
   doi: 10.15625/vap.2019.0001
   url: ''
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Exploring Machine Translation on the Chinese–Vietnamese Language Pair (Extended Abstract)
+  authors: Huu-Anh Tran, Phuoc Tran*, Phuong-Thuy Dao, Thi-Mien Pham
+  venue: Computational Data and Social Networks (CSoNet 2019), Springer LNCS, pp. 205–206
+  venue_short: CSoNet 2019
+  year: 2019
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-3-030-34980-6_24
+  url: https://link.springer.com/chapter/10.1007/978-3-030-34980-6_24
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Assessing the Readability of Vietnamese Texts Through Comparison (Extended Abstract)
+  authors: An-Vinh Luong, Phuoc Tran*
+  venue: Computational Data and Social Networks (CSoNet 2019), Springer LNCS, pp. 201–202
+  venue_short: CSoNet 2019
+  year: 2019
+  type: conference
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.1007/978-3-030-34980-6_22
+  url: https://link.springer.com/chapter/10.1007/978-3-030-34980-6_22
   pdf: ''
   code: ''
   dataset: ''
@@ -895,6 +943,38 @@ publications:
   dataset: ''
   abstract: ''
   bibtex: ''
+- title: Khảo sát yếu tố ranh giới từ trong dịch thống kê Hoa–Việt
+  authors: Trần Thanh Phước*, Đinh Điền
+  venue: Tạp chí Phát triển Khoa học và Công nghệ (ĐHQG-HCM)
+  venue_short: JSTD
+  year: 2015
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://www.vjol.info.vn/index.php/JSTD/article/download/23748/20290/
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Một phương pháp dịch từ mới trong dịch máy Hoa–Việt
+  authors: Trần Thanh Phước*, Nguyễn Thị Thanh Thảo, Trịnh Thanh Duy, Đinh Điền
+  venue: Hội thảo Quốc gia 2015 về Điện tử, Truyền thông và Công nghệ Thông tin (ECIT 2015)
+  venue_short: ECIT 2015
+  year: 2015
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/1G2znLwnSwVTnzkRMJEn5ehoEYStCK7MY/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
 - title: A Novel Approach for Handling Unknown Word Problem in Chinese–Vietnamese Machine Translation
   authors: Phuoc Tran, Dien Dinh
   venue: International Journal of Computational Linguistics and Chinese Language Processing (IJCLCLP), vol. 19, no. 1, pp. 1–10
@@ -906,6 +986,22 @@ publications:
   selected: false
   doi: ''
   url: https://aclanthology.org/O14-2001.pdf
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Retranslating Number Expression Unknown Word in Chinese–Vietnamese Statistical Machine Translation
+  authors: Phuoc Tran*, Dien Dinh
+  venue: Journal of Computer Science and Cybernetics
+  venue_short: JCSC
+  year: 2014
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://vjs.ac.vn/index.php/jcc/article/view/2589
   pdf: ''
   code: ''
   dataset: ''
@@ -938,6 +1034,38 @@ publications:
   selected: false
   doi: 10.1007/978-3-319-02821-7_25
   url: https://link.springer.com/chapter/10.1007/978-3-319-02821-7_25
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Xử lý tên người mới trong dịch thống kê Hoa–Việt
+  authors: Trần Thanh Phước*, Đinh Điền
+  venue: Kỷ yếu Hội nghị Quốc gia lần thứ VI về Nghiên cứu cơ bản và ứng dụng Công nghệ thông tin (FAIR 2013)
+  venue_short: FAIR 2013
+  year: 2013
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://drive.google.com/file/d/1E4yeOKIWzTco9bgiYXw89e8217C-NISz/view
+  pdf: ''
+  code: ''
+  dataset: ''
+  abstract: ''
+  bibtex: ''
+- title: Xử lý câu hỏi chính phản trong dịch thống kê Hoa–Việt
+  authors: Trần Thanh Phước, Đinh Điền
+  venue: Chuyên san “Các công trình nghiên cứu, phát triển và ứng dụng Công nghệ thông tin và Truyền thông”
+  venue_short: Tạp chí TT&TT
+  year: 2012
+  type: national
+  indexing: ''
+  status: Published
+  selected: false
+  doi: ''
+  url: https://ictmag.ictvietnam.vn/cntt-tt/article/view/107
   pdf: ''
   code: ''
   dataset: ''

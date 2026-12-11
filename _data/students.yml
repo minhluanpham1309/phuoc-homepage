@@ -1,0 +1,145 @@
+students:
+- name: Nguyễn Thanh Phong
+  level: phd
+  institution: Ton Duc Thang University
+  status: Ongoing
+  year: ''
+  thesis: Optimizing deep learning-based systems for medical applications with enhanced explainability (xAI)
+- name: Lữ Thị Cẩm Tú
+  level: phd
+  institution: Ho Chi Minh City University of Industry and Trade
+  status: Ongoing
+  year: ''
+  thesis: Research on an Explainable Depression Detection Method Using Multimodal Data
+- name: Huỳnh Thị Vy Hạ
+  level: phd
+  institution: Lac Hong University
+  status: Ongoing
+  year: ''
+  thesis: Representation learning and fusion of spatial–semantic information with knowledge reasoning for explainable tourism recommendation
+- name: Lữ Thị Kim Phụng
+  level: phd
+  institution: Ton Duc Thang University
+  status: Ongoing
+  year: ''
+  thesis: A Knowledge-Enhanced Large Language Model Framework for Explainable Multi-Label Classification of Educational Feedback
+- name: Võ Quốc Tuấn
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2021'
+  thesis: Social emotion analysis for Phan Thiet University
+- name: Taymany Bounnhalith
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2021'
+  thesis: Initialization of bilingual Vietnamese - Laos and application in machine translation
+- name: Bùi Vũ Vĩnh
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2022'
+  thesis: Initialize data for the automatic response system about Nha Trang tourism
+- name: Nguyễn Thị Hồng Yến
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2022'
+  thesis: Research chatbot models and apply them to general admission consulting
+- name: Nguyễn Phục Nghi
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2024'
+  thesis: Creating a Chinese-Vietnamese bilingual corpus and applying it in neural machine translation
+- name: Trần Thị Thu Thuý
+  level: master
+  institution: Ho Chi Minh City University of Industry and Trade
+  status: Graduated
+  year: '2024'
+  thesis: Building an automatic response system for the Training Department at Ho Chi Minh City University of Industry and Trade
+- name: Nguyễn Văn Trọng
+  level: master
+  institution: Lac Hong University
+  status: Graduated
+  year: '2025'
+  thesis: Building an automatic question and answer application in the ceramic field
+- name: Trần Đào Minh Hải
+  level: master
+  institution: Lac Hong University
+  status: Graduated
+  year: '2026'
+  thesis: Using deep learning models to detect anti-state information on social networks
+- name: Nguyễn Thanh Hiền
+  level: master
+  institution: Lac Hong University
+  status: Graduated
+  year: '2026'
+  thesis: Research on deep learning models for multi-modal emotion analysis problem in identifying the risk of school violence
+- name: Võ Khánh Linh
+  level: master
+  institution: University of Science, VNU-HCM
+  status: Graduated
+  year: '2026'
+  thesis: Research on handwriting recognition model for Vietnamese documents
+- name: Huỳnh Thị Vy Hạ
+  level: master
+  institution: Lac Hong University
+  status: Graduated
+  year: '2026'
+  thesis: Suggesting tourist destinations from post-merger boundary data in Vietnam using multi-modal deep learning
+- name: Trần Quốc Vương
+  level: master
+  institution: Lac Hong University
+  status: Graduated
+  year: '2026'
+  thesis: Sử dụng mô hình học sâu hỗ trợ chẩn đoán bệnh từ dữ liệu lâm sàng
+- name: Trần Kỳ Anh
+  level: master
+  institution: Ton Duc Thang University
+  status: Graduated
+  year: '2026'
+  thesis: Building a Mental Health Counseling System Using Large Language Models Combined with Multi-layer Sentiment Analysis
+- name: Trần Tam Khôi
+  level: master
+  institution: Ton Duc Thang University
+  status: Ongoing
+  year: ''
+  thesis: Research and Development of deep learning models for aspect based sentiment analysis
+- name: Nguyễn Hoàng Phong
+  level: master
+  institution: Ton Duc Thang University
+  status: Ongoing
+  year: ''
+  thesis: Research and Development of a Transformer and Contrastive learning-based approach for multimodal aspect-based sentiment analysis of tourism data
+- name: Nguyễn Hữu Dung
+  level: master
+  institution: HCMC University of Education
+  status: Graduated
+  year: '2026'
+  thesis: Phát triển ứng dụng hỏi đáp tự động cho nghiệp vụ công tác sinh viên tai HUIT sử dụng các mô hình học sâu
+- name: Phạm Minh Luân
+  level: master
+  institution: Lac Hong University
+  status: Ongoing
+  year: ''
+  thesis: Phát triển mô hình phân tích cảm xúc đa phương thức xuyên ngôn ngữ trong lĩnh vực dịch vụ khách sạn - nhà hàng
+- name: Nguyễn Minh Phúc
+  level: master
+  institution: Lac Hong University
+  status: Ongoing
+  year: ''
+  thesis: Phát triển hệ thống gợi ý lộ trình học tập cá nhân hoá cho sinh viên ngành Công nghệ thông tin dựa trên đồ thị tri thức và mô hình theo dõi tri thức
+- name: Phạm Huỳnh Yến Trinh
+  level: master
+  institution: Lac Hong University
+  status: Ongoing
+  year: ''
+  thesis: Xây dựng mô hình hỏi đáp về du lịch và lịch sử khu vực Nam bộ
+- name: Lâm Văn Tư
+  level: master
+  institution: HCMC University of Industry and Trade
+  status: Ongoing
+  year: ''
+  thesis: Xây dựng hệ thống cảnh báo sớm sinh viên có nguy cơ học vụ và đề xuất hỗ trợ cá nhân hóa bằng kỹ thuật học máy

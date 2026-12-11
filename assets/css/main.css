@@ -217,3 +217,16 @@ figcaption{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
 }
 @media print{.site-header,.site-footer,.to-top,.toolbar,.pub-links{display:none}.hero{background:none}}
 .ds-card .tag{font:12px/1.6 var(--sans)}
+/* students & service */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:28px}
+.kpis>div{padding:16px 10px;text-align:center;border-right:1px solid var(--rule)}.kpis>div:last-child{border-right:0}
+.kpi{display:block;font:600 2.2rem/1 var(--serif);color:var(--accent-2)}
+.kpi-l{font:12.5px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.booktabs.stu{font-size:14.5px}.booktabs.stu td{vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--rule)}
+.booktabs.stu td.nm{white-space:nowrap;font-weight:600}.booktabs.stu .tag{font:11.5px var(--sans);white-space:nowrap}
+.booktabs.stu th:first-child,.booktabs.stu td:first-child{width:32px;color:var(--muted)}
+.svc{padding-left:20px;margin:0}.svc li{padding:5px 0;border-bottom:1px dashed var(--rule)}
+.chips-inline{display:flex;flex-wrap:wrap;gap:8px}.chips-inline .tag{font-size:13px;padding:3px 10px}
+@media (max-width:760px){.booktabs.stu thead{display:none}.booktabs.stu tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}.booktabs.stu td{display:block;border:0;padding:2px 0}.booktabs.stu td:first-child{display:none}.booktabs.stu td.nm{white-space:normal}}
+.glance-note{margin-top:34px;padding:12px 16px;border-left:3px solid var(--accent);background:var(--paper);font-size:15.5px}
+.nav-links a{padding:6px 9px}

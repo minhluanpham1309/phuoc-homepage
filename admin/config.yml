@@ -49,6 +49,8 @@ collections:
               - { name: google_scholar, label: Google Scholar, widget: string, required: false }
               - { name: orcid, label: ORCID, widget: string, required: false }
               - { name: dblp, label: DBLP, widget: string, required: false }
+              - { name: web_of_science, label: Web of Science, widget: string, required: false }
+              - { name: tdtu_profile, label: Hồ sơ TDTU, widget: string, required: false }
               - { name: researchgate, label: ResearchGate, widget: string, required: false }
               - { name: github, label: GitHub, widget: string, required: false }
               - { name: linkedin, label: LinkedIn, widget: string, required: false }
@@ -132,6 +134,46 @@ collections:
               - { name: funding, label: Cấp / nguồn tài trợ, widget: string, required: false }
               - { name: url, label: Link, widget: string, required: false }
               - { name: summary, label: Mô tả (Markdown), widget: markdown, required: false }
+
+      # ---------- Học viên ----------
+      - name: students
+        label: NCS & Học viên cao học
+        file: _data/students.yml
+        fields:
+          - name: students
+            label: Danh sách
+            label_singular: học viên
+            widget: list
+            add_to_top: true
+            summary: "{{fields.level}} · {{fields.status}} {{fields.year}} · {{fields.name}}"
+            fields:
+              - { name: name, label: Họ tên, widget: string }
+              - name: level
+                label: Bậc
+                widget: select
+                options:
+                  - { label: Nghiên cứu sinh, value: phd }
+                  - { label: Thạc sĩ, value: master }
+              - { name: institution, label: "Trường (tiếng Anh)", widget: string, required: false }
+              - name: status
+                label: Tình trạng
+                widget: select
+                default: Ongoing
+                options:
+                  - { label: Đang thực hiện, value: Ongoing }
+                  - { label: Đã bảo vệ, value: Graduated }
+              - { name: year, label: Năm bảo vệ, widget: string, required: false }
+              - { name: thesis, label: "Tên đề tài (tiếng Anh)", widget: string, required: false }
+
+      # ---------- Hoạt động KHCN ----------
+      - name: service
+        label: Hoạt động KHCN (PC, phản biện)
+        file: _data/service.yml
+        fields:
+          - { name: program_committees, label: Ban chương trình hội nghị, widget: list, required: false, field: { name: name, label: Hội nghị, widget: string } }
+          - { name: journal_reviewer, label: Phản biện tạp chí, widget: list, required: false, field: { name: name, label: Tạp chí, widget: string } }
+          - { name: conference_reviewer, label: Phản biện hội nghị, widget: list, required: false, field: { name: name, label: Hội nghị, widget: string } }
+          - { name: administration, label: Công tác quản lý, widget: list, required: false, field: { name: name, label: Chức vụ, widget: string } }
 
       # ---------- Tin tức ----------
       - name: news

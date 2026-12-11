@@ -1,0 +1,15 @@
+---
+layout: page
+title: Professional Service
+permalink: /service/
+description: Program committees, peer review and academic administration.
+---
+{%- assign sv = site.data.service -%}
+{% if sv.program_committees.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Program Committee Member</h2>
+<ul class="svc">{% for x in sv.program_committees %}<li>{{ x.name }}</li>{% endfor %}</ul></section>{% endif %}
+{% if sv.journal_reviewer.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Journal Reviewer</h2>
+<ul class="svc">{% for x in sv.journal_reviewer %}<li><em>{{ x.name }}</em></li>{% endfor %}</ul></section>{% endif %}
+{% if sv.conference_reviewer.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Conference Reviewer</h2>
+<p class="chips-inline">{% for x in sv.conference_reviewer %}<span class="tag tag-idx">{{ x.name }}</span>{% endfor %}</p></section>{% endif %}
+{% if sv.administration.size > 0 %}<section class="sec reveal"><h2 class="h-sec">Academic Administration</h2>
+<ul class="svc">{% for x in sv.administration %}<li>{{ x.name }}</li>{% endfor %}</ul></section>{% endif %}

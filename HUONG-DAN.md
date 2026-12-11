@@ -23,6 +23,8 @@ Vercel tự build lại trong khoảng 1 phút.
 | Bài báo | thêm/sửa/xoá, loại (quốc tế/hội nghị/trong nước), chỉ mục SCIE/Scopus, DOI, PDF, code, dữ liệu | `_data/publications.yml` |
 | Kho ngữ liệu / Dataset | tên, nhóm, link tải, bài cần trích dẫn | `_data/datasets.yml` |
 | Dự án | đề tài nghiên cứu và dự án ứng dụng | `_data/projects.yml` |
+| NCS & Học viên cao học | họ tên, bậc, trường, đề tài, đã bảo vệ hay đang thực hiện | `_data/students.yml` |
+| Hoạt động KHCN | ban chương trình, phản biện tạp chí/hội nghị, công tác quản lý | `_data/service.yml` |
 | Tin tức | ngày + nội dung | `_data/news.yml` |
 | CV học thuật | học vấn, công tác, đề tài, giải thưởng, phản biện | `_data/cv.yml` |
 

@@ -7,12 +7,12 @@ position: Lecturer & Researcher, Faculty of Information Technology
 roles:
   - Assistant Dean, Faculty of Information Technology
   - Head of Information Systems Department
-  - Researcher, Natural Language Processing & Knowledge Discovery Laboratory
+  - Key member, Strong Research Group on Natural Language Processing & Knowledge Discovery
 affiliation: Ton Duc Thang University
 affiliation_url: https://it.tdtu.edu.vn
 lab: Natural Language Processing and Knowledge Discovery Laboratory
 lab_url: https://science.tdtu.edu.vn/en/research/NLP-KD
-email: ""
+email: tranthanhphuoc@tdtu.edu.vn
 location: Ho Chi Minh City, Vietnam
 photo: /assets/img/phuoc.jpg
 cv_pdf: ""
@@ -29,12 +29,14 @@ bio: |
   them to the community.
 
   I received the B.Sc. in Information Technology from Ho Chi Minh City University of Education (2006), and the
-  M.Sc. (2011) and Ph.D. (2018) in Computer Science from the University of Science, VNU-HCM.
+  M.Sc. in Information Systems (2011) and Ph.D. in Computer Science (2018) from the University of Science, VNU-HCM.
 interests:
   - Machine Translation (Chinese–Vietnamese)
   - Question Answering & Retrieval-Augmented Generation
   - Sentiment & Aspect-Based Sentiment Analysis
   - Text Classification & Fake News Detection
+  - Visual Question Answering
+  - Machine Translation for Low-Resource Language Pairs
   - Corpus Construction & Benchmarks
   - Knowledge Graphs & Recommender Systems
   - Information Systems
@@ -43,6 +45,8 @@ links:
   google_scholar: https://scholar.google.com/citations?user=qV0b7RkAAAAJ&hl=en
   orcid: https://orcid.org/0000-0003-0793-9590
   dblp: https://dblp.org/pid/138/9941.html
+  web_of_science: https://www.webofscience.com/wos/author/record/GLU-1021-2022
+  tdtu_profile: https://elit.tdtu.edu.vn/en/profiles/tranthanhphuoc@tdtu.edu.vn/view
   researchgate: https://www.researchgate.net/profile/Phuoc-Tran
   github: ""
   linkedin: ""

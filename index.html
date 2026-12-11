@@ -18,7 +18,9 @@ title: About
         {% if l.google_scholar != "" %}<li><a href="{{ l.google_scholar }}"><i class="ai ai-google-scholar"></i> Google Scholar</a></li>{% endif %}
         {% if l.orcid != "" %}<li><a href="{{ l.orcid }}"><i class="ai ai-orcid"></i> {{ l.orcid | remove: 'https://orcid.org/' }}</a></li>{% endif %}
         {% if l.dblp != "" %}<li><a href="{{ l.dblp }}"><i class="ai ai-dblp"></i> DBLP</a></li>{% endif %}
+        {% if l.web_of_science != "" %}<li><a href="{{ l.web_of_science }}"><i class="ai ai-clarivate"></i> Web of Science</a></li>{% endif %}
         {% if l.researchgate != "" %}<li><a href="{{ l.researchgate }}"><i class="ai ai-researchgate"></i> ResearchGate</a></li>{% endif %}
+        {% if l.tdtu_profile != "" %}<li><a href="{{ l.tdtu_profile }}"><i class="fa-solid fa-building-columns"></i> TDTU profile</a></li>{% endif %}
         {% if p.email != "" %}<li><a href="mailto:{{ p.email }}"><i class="fa-regular fa-envelope"></i> {{ p.email }}</a></li>{% endif %}
       </ul>
     </div>
@@ -53,6 +55,8 @@ title: About
   <section class="sec reveal">
     <h2 class="h-sec">Research at a Glance</h2>
     {% include stats.html %}
+    {%- assign stu = site.data.students.students -%}{%- assign nphd = stu | where: "level", "phd" | size -%}{%- assign nms = stu | where: "level", "master" | where: "status", "Graduated" | size -%}{%- assign nmo = stu | where: "level", "master" | where: "status", "Ongoing" | size -%}{%- assign ngr = site.data.projects.projects | where: "kind", "research" | size -%}
+    <p class="glance-note">Supervision and funding: <a href="{{ '/students/' | relative_url }}">{{ nphd }} doctoral students, {{ nms }} graduated and {{ nmo }} current master's students</a>; principal investigator or key member of <a href="{{ '/projects/' | relative_url }}">{{ ngr }} research projects</a>; program committee member and reviewer for <a href="{{ '/service/' | relative_url }}">{{ site.data.service.program_committees.size }} conferences and {{ site.data.service.journal_reviewer.size }} journals</a>.</p>
   </section>
 
   {% assign selected = allpubs | where: "selected", true | sort: "year" | reverse %}

@@ -3,7 +3,7 @@ education:
     institution: University of Science, Vietnam National University – Ho Chi Minh City
     period: "2018"
     details: "Research on Chinese–Vietnamese machine translation."
-  - degree: M.Sc. in Computer Science
+  - degree: M.Sc. in Information Systems
     institution: University of Science, Vietnam National University – Ho Chi Minh City
     period: "2011"
     details: ""
@@ -14,7 +14,7 @@ education:
 experience:
   - title: Lecturer, Faculty of Information Technology
     organization: Ton Duc Thang University
-    period: 2015 – present
+    period: 04/2015 – present
     details: "Researcher, Natural Language Processing and Knowledge Discovery Laboratory. Head of Information Systems Department. Assistant Dean (2017–2018, 2022–2024, 2025–present)."
   - title: Leader, Database & API team (collaborator)
     organization: Trungtamduocpham e-commerce platform, ConnectPharm Company
@@ -26,9 +26,17 @@ experience:
     details: ""
   - title: Lecturer and Researcher, Faculty of Information Technology
     organization: Ho Chi Minh City University of Industry and Trade
-    period: 2006 – 2015
+    period: 12/2006 – 03/2015
+    details: ""
+  - title: Software Engineer
+    organization: BSC Software Company
+    period: 06/2006 – 11/2006
     details: ""
 grants:
+  - title: "Nghiên cứu và áp dụng mô hình phân lớp văn bản vào bài toán phân loại phản hồi người dùng tại doanh nghiệp cung cấp sản phẩm điện (Text classification for user feedback at an electrical-products enterprise)"
+    period: 2025
+    role: Principal Investigator
+    funding: Institutional research grant
   - title: "Phương pháp xây dựng kho ngữ liệu song ngữ Hoa–Việt từ trang web phụ đề và ứng dụng trong dịch máy Hoa–Việt (Building a Chinese–Vietnamese bilingual corpus from subtitle websites for machine translation)"
     period: 2024 – 2025
     role: Principal Investigator
@@ -40,9 +48,8 @@ grants:
   - title: "Xây dựng hệ thống trả lời tự động về tư vấn tuyển sinh sau đại học tại Trường Đại học Công nghiệp Thực phẩm TP.HCM (Automatic question answering for postgraduate admission counselling)"
     period: 2019 – 2020
     role: Key member
-    funding: HCMC Youth Union Science Incubator Program
+    funding: City-level project, HCMC Youth Union Science Incubator Program
 awards: []
 service:
-  - text: "**Journal reviewer:** ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP); IEEE Access; Natural Language Processing; Scientific Reports; PeerJ Computer Science; International Journal of Intelligent Information and Database Systems (IJIIDS); Vietnam Journal of Computer Science; Discover Artificial Intelligence"
-  - text: "**Conference reviewer:** ICCIES, KSE, ACIIDS, FAIR, RIVF, CITA"
+  - text: "See the [Service](/service/) page for program committees and journal reviewing."
 skills: []
