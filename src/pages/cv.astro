@@ -1,0 +1,57 @@
+---
+import Bi from '../components/Bi.astro';
+import Section from '../components/Section.astro';
+import Stats from '../components/Stats.astro';
+import T from '../components/T.astro';
+import Page from '../layouts/Page.astro';
+import { cv, profile as p } from '../lib/data';
+---
+<Page
+  title="Curriculum Vitae"
+  titleVi="Lý lịch khoa học"
+  description="Education, appointments, research grants, publications and academic service."
+  descriptionVi="Quá trình đào tạo, công tác, đề tài nghiên cứu, công bố khoa học và hoạt động học thuật."
+>
+  {p.cv_pdf && <p class="reveal"><a class="btn btn-primary" href={p.cv_pdf}><i class="fa-solid fa-file-arrow-down"></i> <T k="download_pdf" /></a></p>}
+
+  {cv.education.length > 0 && (
+    <Section label="education">
+      <dl class="cv-list">{cv.education.map((e) => <><dt><Bi en={e.period} vi={e.period_vi} /></dt><dd><strong><Bi en={e.degree} vi={e.degree_vi} /></strong>, <Bi en={e.institution} vi={e.institution_vi} />{e.details && <div class="muted"><Bi en={e.details} vi={e.details_vi} /></div>}</dd></>)}</dl>
+    </Section>
+  )}
+
+  {cv.experience.length > 0 && (
+    <Section label="experience">
+      <dl class="cv-list">{cv.experience.map((e) => <><dt><Bi en={e.period} vi={e.period_vi} /></dt><dd><strong><Bi en={e.title} vi={e.title_vi} /></strong>, <Bi en={e.organization} vi={e.organization_vi} />{e.details && <div class="muted"><Bi en={e.details} vi={e.details_vi} md="inline" /></div>}</dd></>)}</dl>
+    </Section>
+  )}
+
+  {cv.grants.length > 0 && (
+    <Section label="grants">
+      <dl class="cv-list">{cv.grants.map((g) => <><dt>{g.period}</dt><dd>{g.title}<div class="muted"><Bi en={g.role} vi={g.role_vi} />{g.funding && <> · <Bi en={g.funding} vi={g.funding_vi} /></>}</div></dd></>)}</dl>
+    </Section>
+  )}
+
+  <Section label="publications">
+    <Stats />
+    <p><a class="more" href="/publications/"><T k="full_pub_list" /> <i class="fa-solid fa-arrow-right"></i></a></p>
+  </Section>
+
+  {cv.awards.length > 0 && (
+    <Section label="awards">
+      <dl class="cv-list">{cv.awards.map((a) => <><dt>{a.year}</dt><dd><Bi en={a.title} vi={a.title_vi} md="inline" /></dd></>)}</dl>
+    </Section>
+  )}
+
+  {cv.service.length > 0 && (
+    <Section label="service">
+      <ul class="plain-list">{cv.service.map((s) => <li><Bi en={s.text} vi={s.text_vi} md="inline" /></li>)}</ul>
+    </Section>
+  )}
+
+  {cv.skills.length > 0 && (
+    <Section label="skills">
+      <dl class="cv-list">{cv.skills.map((s) => <><dt><Bi en={s.category} vi={s.category_vi} /></dt><dd><Bi en={s.items} vi={s.items_vi} /></dd></>)}</dl>
+    </Section>
+  )}
+</Page>

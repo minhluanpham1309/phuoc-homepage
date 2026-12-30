@@ -1,0 +1,95 @@
+---
+import Bi from '../components/Bi.astro';
+import FullName from '../components/FullName.astro';
+import NewsList from '../components/NewsList.astro';
+import Publication from '../components/Publication.astro';
+import Stats from '../components/Stats.astro';
+import T from '../components/T.astro';
+import Base from '../layouts/Base.astro';
+import { byYearDesc, news, profile as p, projects, publications, service, students } from '../lib/data';
+
+const l = p.links;
+const selected = byYearDesc(publications.filter((pub) => pub.selected === true));
+const interestsVi = p.interests_vi.length ? p.interests_vi : p.interests;
+const rolesVi = p.roles_vi.length ? p.roles_vi : p.roles;
+
+const phd = students.filter((s) => s.level === 'phd').length;
+const masters = students.filter((s) => s.level === 'master');
+const graduated = masters.filter((s) => s.status === 'Graduated').length;
+const ongoing = masters.length - graduated;
+const grants = projects.filter((x) => x.kind === 'research').length;
+const committees = service.programCommittees.length;
+const journals = service.journalReviewer.length;
+---
+<Base title="About">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="portrait reveal">
+        {p.photo
+          ? <img src={p.photo} alt={`${p.title_prefix} ${p.name}`} />
+          : <div class="monogram" aria-label={p.name}><span>PT</span></div>}
+        <ul class="id-links">
+          {l.google_scholar && <li><a href={l.google_scholar}><i class="ai ai-google-scholar"></i> Google Scholar</a></li>}
+          {l.orcid && <li><a href={l.orcid}><i class="ai ai-orcid"></i> {l.orcid.replace('https://orcid.org/', '')}</a></li>}
+          {l.web_of_science && <li><a href={l.web_of_science}><i class="ai ai-clarivate"></i> Web of Science</a></li>}
+          {l.dblp && <li><a href={l.dblp}><i class="ai ai-dblp"></i> DBLP</a></li>}
+          {l.researchgate && <li><a href={l.researchgate}><i class="ai ai-researchgate"></i> ResearchGate</a></li>}
+          {l.tdtu_profile && <li><a href={l.tdtu_profile}><i class="fa-solid fa-building-columns"></i> <T k="tdtu_profile" /></a></li>}
+          {p.email && <li><a href={`mailto:${p.email}`}><i class="fa-regular fa-envelope"></i> {p.email}</a></li>}
+        </ul>
+      </div>
+      <div class="titlepage reveal">
+        <p class="eyebrow"><Bi en={p.headline} vi={p.headline_vi} /></p>
+        <h1 class="hero-name"><FullName /></h1>
+        <p class="native"><Bi en={p.name_native} vi={p.name} /></p>
+        <ol class="affils">
+          <li><sup>1</sup><Bi en={p.position} vi={p.position_vi} />, <a href={p.affiliation_url}><Bi en={p.affiliation} vi={p.affiliation_vi} /></a>, <Bi en={p.location} vi={p.location_vi} /></li>
+          <li><sup>2</sup><a href={p.lab_url}><Bi en={p.lab} vi={p.lab_vi} /></a>, <Bi en={p.affiliation} vi={p.affiliation_vi} /></li>
+        </ol>
+        <div class="abstract">
+          <p><span class="abs-lbl"><T k="abstract_lbl" /></span>{' '}<Bi en={p.summary} vi={p.summary_vi} /></p>
+          <p class="kw"><span class="abs-lbl"><T k="index_terms" /></span>{' '}<span class="i-en">{p.interests.map((x, i) => <>{i > 0 && ', '}<em>{x}</em></>)}.</span><span class="i-vi">{interestsVi.map((x, i) => <>{i > 0 && ', '}<em>{x}</em></>)}.</span></p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="/publications/"><i class="fa-solid fa-book-open"></i> <T k="btn_pubs" /> ({publications.length})</a>
+          <a class="btn btn-ghost" href="/datasets/"><i class="fa-solid fa-database"></i> <T k="btn_datasets" /></a>
+          {p.cv_pdf
+            ? <a class="btn btn-ghost" href={p.cv_pdf}><i class="fa-solid fa-file-arrow-down"></i> <T k="btn_cv" /> (PDF)</a>
+            : <a class="btn btn-ghost" href="/cv/"><i class="fa-regular fa-id-card"></i> <T k="btn_cv" /></a>}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container home-main">
+    <section class="sec reveal">
+      <h2 class="h-sec"><T k="biography" /></h2>
+      <div class="bio prose"><Bi en={p.bio} vi={p.bio_vi} md="block" /></div>
+      {p.roles.length > 0 && <><ul class="roles i-en">{p.roles.map((r) => <li>{r}</li>)}</ul><ul class="roles i-vi">{rolesVi.map((r) => <li>{r}</li>)}</ul></>}
+    </section>
+
+    <section class="sec reveal">
+      <h2 class="h-sec"><T k="glance" /></h2>
+      <Stats />
+      <p class="glance-note i-en">Supervision and funding: <a href="/students/">{phd} doctoral students, {graduated} graduated and {ongoing} current master's students</a>; principal investigator or key member of <a href="/projects/">{grants} research projects</a>; program committee member and reviewer for <a href="/service/">{committees} conferences and {journals} journals</a>.</p>
+      <p class="glance-note i-vi">Hướng dẫn và đề tài: <a href="/students/">{phd} nghiên cứu sinh, {graduated} học viên cao học đã bảo vệ và {ongoing} học viên đang thực hiện</a>; chủ nhiệm hoặc thành viên chính <a href="/projects/">{grants} đề tài nghiên cứu</a>; thành viên ban chương trình và phản biện cho <a href="/service/">{committees} hội nghị và {journals} tạp chí</a>.</p>
+    </section>
+
+    {selected.length > 0 && (
+      <section class="sec reveal">
+        <div class="sec-head"><h2 class="h-sec"><T k="selected_pubs" /></h2><a href="/publications/" class="more"><T k="full_list" /> <i class="fa-solid fa-arrow-right"></i></a></div>
+        <ol class="pubs pubs-selected">
+          {selected.map((pub, i) => <Publication pub={pub} uid={`sel${i + 1}`} />)}
+        </ol>
+        <p class="footnote"><sup class="corr">*</sup> <T k="corresponding" /></p>
+      </section>
+    )}
+
+    {news.length > 0 && (
+      <section class="sec reveal">
+        <div class="sec-head"><h2 class="h-sec"><T k="news" /></h2>{news.length > 5 && <a href="/news/" class="more"><T k="all_news" /> <i class="fa-solid fa-arrow-right"></i></a>}</div>
+        <NewsList items={news.slice(0, 5)} />
+      </section>
+    )}
+  </main>
+</Base>

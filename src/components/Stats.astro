@@ -1,0 +1,60 @@
+---
+// Table 1 (thống kê công bố) và Figure 1 (số công bố theo năm), tính từ dữ liệu bài báo
+import { countType, datasets, publications as pubs } from '../lib/data';
+import T from './T.astro';
+
+const journals = countType(pubs, 'journal');
+const scie = pubs.filter((p) => p.type === 'journal' && p.indexing?.includes('SCIE')).length;
+const rows = [
+  { label: 'row_scie', value: scie },
+  { label: 'row_other', value: journals - scie },
+  { label: 'row_conf', value: countType(pubs, 'conference') },
+  { label: 'row_nat', value: countType(pubs, 'national') },
+  { label: 'row_total', value: pubs.length, sum: true },
+  { label: 'row_ds', value: datasets.filter((d) => d.url).length },
+];
+
+const years = [...new Set(pubs.map((p) => p.year))].sort((a, b) => a - b).map((year) => {
+  const inYear = pubs.filter((p) => p.year === year);
+  return {
+    year,
+    total: inYear.length,
+    journal: countType(inYear, 'journal'),
+    conference: countType(inYear, 'conference'),
+    national: countType(inYear, 'national'),
+  };
+});
+const max = Math.max(1, ...years.map((y) => y.total));
+const first = years[0]?.year;
+const last = years.at(-1)?.year;
+const short = (year?: number) => String(year ?? '').slice(2, 4);
+---
+<div class="glance">
+  <figure class="tbl reveal">
+    <figcaption><span class="cap"><T k="table1" /></span> <T k="table1_cap" /> ({first}–{last}).</figcaption>
+    <table class="booktabs">
+      <thead><tr><th><T k="category" /></th><th class="num"><T k="count" /></th></tr></thead>
+      <tbody>
+        {rows.map(({ label, value, sum }) => <tr class:list={[{ sum }]}><td><T k={label} /></td><td class="num">{value}</td></tr>)}
+      </tbody>
+    </table>
+  </figure>
+  <figure class="fig reveal">
+    <figcaption><span class="cap"><T k="fig1" /></span> <T k="fig1_cap" /></figcaption>
+    <div class="chart" style={`--max: ${max}`}>
+      <div class="chart-grid" aria-hidden="true"><span data-v={max}></span><span data-v={Math.floor(max / 2)}></span><span data-v="0"></span></div>
+      <div class="bars">
+        {years.map((y) => (
+          <div class="bar" title={`${y.year}: ${y.total} (${y.journal} journal, ${y.conference} conference, ${y.national} national)`}>
+            <div class="stack">
+              {(['national', 'conference', 'journal'] as const).map((type) => y[type] > 0 && <span class={`seg seg-${type}`} style={`--v: ${y[type]}`}></span>)}
+            </div>
+            <span class="bar-n">{y.total}</span>
+            <span class="bar-y">{short(y.year)}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="legend"><span><i class="sw seg-journal"></i><T k="lg_journal" /></span><span><i class="sw seg-conference"></i><T k="lg_conf" /></span><span><i class="sw seg-national"></i><T k="lg_nat" /></span><span class="muted"><T k="lg_x" /> (’{short(first)}–’{short(last)})</span></div>
+  </figure>
+</div>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://phuoc-homepage.vercel.app/sitemap.xml

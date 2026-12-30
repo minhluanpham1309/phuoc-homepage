@@ -1,0 +1,28 @@
+---
+import Bi from '../components/Bi.astro';
+import T from '../components/T.astro';
+import Page from '../layouts/Page.astro';
+import { datasets } from '../lib/data';
+const areas = [...new Set(datasets.map((d) => d.area))].map((area) => datasets.filter((d) => d.area === area));
+---
+<Page
+  title="Corpora & Datasets"
+  titleVi="Kho ngữ liệu & Bộ dữ liệu"
+  description="Open corpora released by our group. Please cite the corresponding paper when you use them."
+  descriptionVi="Các kho ngữ liệu mở do nhóm công bố. Vui lòng trích dẫn bài báo tương ứng khi sử dụng."
+>
+  {areas.map((items) => (
+    <section class="sec reveal">
+      <h2 class="h-sec"><Bi en={items[0].area} vi={items[0].area_vi} /></h2>
+      <div class="ds-grid">
+        {items.map((d) => (
+          <article class:list={['ds-card', { 'is-soon': !d.url }]}>
+            <header><h3>{d.name}</h3>{d.url ? <a class="lnk" href={d.url}><i class="fa-solid fa-download"></i> <T k="access" /></a> : <span class="tag tag-status"><T k="forthcoming" /></span>}</header>
+            <p><Bi en={d.description} vi={d.description_vi} /></p>
+            {d.cite && <div class="cite"><span class="cite-lbl"><T k="please_cite" /></span>{d.cite}{d.doi && <> <a href={`https://doi.org/${d.doi}`}>doi:{d.doi}</a></>}</div>}
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</Page>

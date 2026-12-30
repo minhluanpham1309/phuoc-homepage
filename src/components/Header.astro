@@ -1,0 +1,23 @@
+---
+import { NAV } from '../lib/nav';
+import FullName from './FullName.astro';
+import LangToggle from './LangToggle.astro';
+import T from './T.astro';
+const current = Astro.url.pathname;
+---
+<header class="site-header">
+  <nav class="container nav">
+    <a class="brand" href="/"><span class="brand-mark">PT</span><span class="brand-name"><FullName /></span></a>
+    <div class="nav-right">
+      <LangToggle />
+      <button class="nav-toggle" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')"><i class="fa-solid fa-bars"></i></button>
+    </div>
+    <ul class="nav-links">
+      {NAV.map((item) => (
+        <li><a href={item.path} class:list={[{ active: current === item.path }]}><T k={item.label} /></a></li>
+      ))}
+      <li class="hide-sm"><LangToggle /></li>
+      <li><button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button></li>
+    </ul>
+  </nav>
+</header>

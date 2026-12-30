@@ -1,0 +1,32 @@
+---
+import StudentTable from '../components/StudentTable.astro';
+import T from '../components/T.astro';
+import Page from '../layouts/Page.astro';
+import { byYearDesc, students } from '../lib/data';
+
+const pick = (level: string) => {
+  const all = students.filter((s) => s.level === level);
+  const ongoing = all.filter((s) => s.status !== 'Graduated');
+  const graduated = byYearDesc(all.filter((s) => s.status === 'Graduated'));
+  return { all: [...ongoing, ...graduated], ongoing, graduated };
+};
+const phd = pick('phd');
+const master = pick('master');
+const kpis = [
+  { value: phd.all.length, label: 'phd_students' },
+  { value: master.graduated.length, label: 'ms_grad' },
+  { value: master.ongoing.length, label: 'ms_on' },
+];
+---
+<Page
+  title="Students & Supervision"
+  titleVi="Học viên & Nghiên cứu sinh"
+  description="Doctoral and master's students supervised or co-supervised."
+  descriptionVi="Nghiên cứu sinh và học viên cao học do thầy hướng dẫn hoặc đồng hướng dẫn."
+>
+  <div class="kpis reveal">
+    {kpis.map(({ value, label }) => <div><span class="kpi">{value}</span><span class="kpi-l"><T k={label} /></span></div>)}
+  </div>
+  {phd.all.length > 0 && <StudentTable label="doctoral" topic="diss_topic" students={phd.all} />}
+  {master.all.length > 0 && <StudentTable label="masters" topic="thesis_topic" students={master.all} />}
+</Page>

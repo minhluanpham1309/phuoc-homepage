@@ -1,0 +1,6 @@
+---
+import T from './T.astro';
+interface Props { label: string }
+---
+<section class="sec reveal"><h2 class="h-sec"><T k={Astro.props.label} /></h2>
+<slot /></section>

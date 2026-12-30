@@ -1,0 +1,18 @@
+---
+import Bi from '../components/Bi.astro';
+import Section from '../components/Section.astro';
+import Page from '../layouts/Page.astro';
+import { service } from '../lib/data';
+const { programCommittees, journalReviewer, conferenceReviewer, administration } = service;
+---
+<Page
+  title="Professional Service"
+  titleVi="Hoạt động chuyên môn"
+  description="Program committees, peer review and academic administration."
+  descriptionVi="Ban chương trình hội nghị, phản biện tạp chí/hội nghị và công tác quản lý học thuật."
+>
+  {programCommittees.length > 0 && <Section label="pc"><ul class="svc">{programCommittees.map((x) => <li>{x.name}</li>)}</ul></Section>}
+  {journalReviewer.length > 0 && <Section label="jrev"><ul class="svc">{journalReviewer.map((x) => <li><em>{x.name}</em></li>)}</ul></Section>}
+  {conferenceReviewer.length > 0 && <Section label="crev"><p class="chips-inline">{conferenceReviewer.map((x) => <span class="tag tag-idx">{x.name}</span>)}</p></Section>}
+  {administration.length > 0 && <Section label="admin"><ul class="svc">{administration.map((x) => <li><Bi en={x.name} vi={x.name_vi} /></li>)}</ul></Section>}
+</Page>

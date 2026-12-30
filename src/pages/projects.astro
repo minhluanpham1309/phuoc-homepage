@@ -1,0 +1,22 @@
+---
+import Project from '../components/Project.astro';
+import Section from '../components/Section.astro';
+import Page from '../layouts/Page.astro';
+import { projects } from '../lib/data';
+const groups = [
+  { label: 'research_projects', items: projects.filter((p) => p.kind === 'research') },
+  { label: 'app_projects', items: projects.filter((p) => p.kind !== 'research') },
+].filter(({ items }) => items.length > 0);
+---
+<Page
+  title="Projects"
+  titleVi="Đề tài & Dự án"
+  description="Funded research projects and applied software projects."
+  descriptionVi="Các đề tài nghiên cứu được tài trợ và dự án phần mềm ứng dụng."
+>
+  {groups.map(({ label, items }) => (
+    <Section label={label}>
+      <ol class="proj-list">{items.map((project) => <Project project={project} />)}</ol>
+    </Section>
+  ))}
+</Page>

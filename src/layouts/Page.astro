@@ -1,0 +1,27 @@
+---
+// Khung chung cho các trang con: tiêu đề lớn + nội dung
+import Bi from '../components/Bi.astro';
+import FullName from '../components/FullName.astro';
+import { profile } from '../lib/data';
+import Base from './Base.astro';
+interface Props {
+  title: string;
+  titleVi: string;
+  description?: string;
+  descriptionVi?: string;
+  path?: string;
+}
+const { title, titleVi, description, descriptionVi, path } = Astro.props;
+---
+<Base title={title} description={description} path={path}>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow"><FullName /> · <Bi en={profile.affiliation} vi={profile.affiliation_vi} /></p>
+      <h1 class="page-title"><Bi en={title} vi={titleVi} /></h1>
+      {description && <p class="page-desc"><Bi en={description} vi={descriptionVi} /></p>}
+    </div>
+  </section>
+  <main class="container page-main">
+    <slot />
+  </main>
+</Base>

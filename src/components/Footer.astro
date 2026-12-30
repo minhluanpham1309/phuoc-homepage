@@ -1,0 +1,18 @@
+---
+import { profile as p } from '../lib/data';
+import Bi from './Bi.astro';
+import FullName from './FullName.astro';
+import Social from './Social.astro';
+import T from './T.astro';
+const built = new Date().toISOString().slice(0, 10);
+---
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong><FullName /></strong> <span class="muted i-en">({p.name_native})</span>
+      <p class="muted"><Bi en={p.position} vi={p.position_vi} /> · <Bi en={p.affiliation} vi={p.affiliation_vi} /> · <Bi en={p.location} vi={p.location_vi} /></p>
+    </div>
+    <Social />
+  </div>
+  <div class="container footer-bottom muted">© {built.slice(0, 4)} {p.name} · <T k="last_updated" /> {built}</div>
+</footer>

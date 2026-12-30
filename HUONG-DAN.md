@@ -1,6 +1,6 @@
 # Hướng dẫn cập nhật website TS. Trần Thanh Phước
 
-Site viết bằng Jekyll, deploy trên Vercel. Mọi nội dung nằm trong thư mục `_data/` (file YAML) và được
+Site viết bằng Astro, deploy trên Vercel. Mọi nội dung nằm trong thư mục `src/data/` (file YAML) và được
 sửa qua trang quản trị **`/admin`**. Không có database: mỗi lần bấm Save, admin commit vào GitHub và
 Vercel tự build lại trong khoảng 1 phút.
 
@@ -19,14 +19,14 @@ Vercel tự build lại trong khoảng 1 phút.
 
 | Mục | Sửa gì | File |
 |---|---|---|
-| Hồ sơ cá nhân | tên, chức danh, ảnh chân dung, tiểu sử, hướng nghiên cứu, link Scholar/ORCID/DBLP, CV PDF | `_data/profile.yml` |
-| Bài báo | thêm/sửa/xoá, loại (quốc tế/hội nghị/trong nước), chỉ mục SCIE/Scopus, DOI, PDF, code, dữ liệu | `_data/publications.yml` |
-| Kho ngữ liệu / Dataset | tên, nhóm, link tải, bài cần trích dẫn | `_data/datasets.yml` |
-| Dự án | đề tài nghiên cứu và dự án ứng dụng | `_data/projects.yml` |
-| NCS & Học viên cao học | họ tên, bậc, trường, đề tài, đã bảo vệ hay đang thực hiện | `_data/students.yml` |
-| Hoạt động KHCN | ban chương trình, phản biện tạp chí/hội nghị, công tác quản lý | `_data/service.yml` |
-| Tin tức | ngày + nội dung | `_data/news.yml` |
-| CV học thuật | học vấn, công tác, đề tài, giải thưởng, phản biện | `_data/cv.yml` |
+| Hồ sơ cá nhân | tên, chức danh, ảnh chân dung, tiểu sử, hướng nghiên cứu, link Scholar/ORCID/DBLP, CV PDF | `src/data/profile.yml` |
+| Bài báo | thêm/sửa/xoá, loại (quốc tế/hội nghị/trong nước), chỉ mục SCIE/Scopus, DOI, PDF, code, dữ liệu | `src/data/publications.yml` |
+| Kho ngữ liệu / Dataset | tên, nhóm, link tải, bài cần trích dẫn | `src/data/datasets.yml` |
+| Dự án | đề tài nghiên cứu và dự án ứng dụng | `src/data/projects.yml` |
+| NCS & Học viên cao học | họ tên, bậc, trường, đề tài, đã bảo vệ hay đang thực hiện | `src/data/students.yml` |
+| Hoạt động KHCN | ban chương trình, phản biện tạp chí/hội nghị, công tác quản lý | `src/data/service.yml` |
+| Tin tức | ngày + nội dung | `src/data/news.yml` |
+| CV học thuật | học vấn, công tác, đề tài, giải thưởng, phản biện | `src/data/cv.yml` |
 
 ## 3. Quy ước khi nhập bài báo
 
@@ -40,8 +40,9 @@ Vercel tự build lại trong khoảng 1 phút.
 ## 4. Chạy thử trên máy (không bắt buộc)
 
 ```bash
-bundle install
-bundle exec jekyll serve   # mở http://localhost:4000
+npm install
+npm run dev      # mở http://localhost:4321
+npm run build    # build thử, kết quả nằm trong dist/
 ```
 
 ## Song ngữ Anh – Việt
@@ -49,4 +50,4 @@ bundle exec jekyll serve   # mở http://localhost:4000
 - Trên web có nút **EN | VI** ở thanh menu. Trình duyệt nhớ lựa chọn của người xem; lần đầu sẽ theo ngôn ngữ của trình duyệt.
 - Trong /admin, các ô có chữ **(tiếng Việt)** là bản tiếng Việt (trường `_vi` trong file YAML). Để trống thì web hiện bản tiếng Anh.
 - Tên bài báo, tên đề tài, tên luận văn/luận án, tên tạp chí/hội nghị giữ nguyên một bản, không cần dịch.
-- Chữ cố định của giao diện (menu, tiêu đề mục, nút bấm) nằm trong `_data/i18n.yml`, mỗi mục có `en` và `vi`.
+- Chữ cố định của giao diện (menu, tiêu đề mục, nút bấm) nằm trong `src/data/i18n.yml`, mỗi mục có `en` và `vi`.

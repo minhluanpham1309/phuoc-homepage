@@ -1,0 +1,49 @@
+---
+import Publication from '../components/Publication.astro';
+import T from '../components/T.astro';
+import Page from '../layouts/Page.astro';
+import { byYearDesc, countType, i18n, publications, pubType } from '../lib/data';
+
+// Trong mỗi năm xếp theo loại; mã J/C/N/O đánh số lùi để bài cũ nhất mang số 1.
+const TYPES = ['journal', 'conference', 'national', 'other'];
+const PREFIX: Record<string, string> = { journal: 'J', conference: 'C', national: 'N', other: 'O' };
+const next = Object.fromEntries(TYPES.map((type) => [type, countType(publications, type)]));
+const chips = TYPES.slice(0, 3).map((type) => ({ type, count: next[type] })).filter(({ count }) => count > 0);
+
+const sorted = byYearDesc(publications);
+const years = [...new Set(sorted.map((pub) => pub.year))].map((year) => ({
+  year,
+  items: TYPES.flatMap((type) => sorted.filter((pub) => pub.year === year && pubType(pub) === type)).map((pub) => ({
+    pub,
+    label: `${PREFIX[pubType(pub)]}${next[pubType(pub)]--}`,
+  })),
+}));
+const placeholder = i18n.search_ph;
+---
+<Page
+  title="Publications"
+  titleVi="Công bố khoa học"
+  description="Journal articles, conference papers and national publications, numbered by venue type in chronological order."
+  descriptionVi="Bài báo tạp chí, hội nghị quốc tế và trong nước, đánh số theo loại hình và thứ tự thời gian."
+>
+  <div class="toolbar reveal">
+    <div class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="pub-search" type="search" placeholder={placeholder.en} data-ph-en={placeholder.en} data-ph-vi={placeholder.vi} /></div>
+    <div class="filter">
+      <button class="chip active" data-filter="all"><T k="all" /> <span>{publications.length}</span></button>
+      {chips.map(({ type, count }) => (
+        <button class="chip" data-filter={type}><T k={`t_${type}`} /> <span>{count}</span></button>
+      ))}
+      <button class="chip chip-idx" data-index="scie"><T k="scie_only" /></button>
+    </div>
+  </div>
+  <p class="legend-line muted"><T k="pub_legend" /></p>
+  {years.map(({ year, items }) => (
+    <div class="year-group">
+      <h2 class="year"><span>{year}</span></h2>
+      <ol class="pubs">
+        {items.map(({ pub, label }) => <Publication pub={pub} uid={label} label={label} />)}
+      </ol>
+    </div>
+  ))}
+  <p class="muted empty-msg" hidden><T k="no_match" /></p>
+</Page>

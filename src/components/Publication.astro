@@ -1,0 +1,54 @@
+---
+import { pubType, type Publication } from '../lib/data';
+import { markdown } from '../lib/text';
+import Authors from './Authors.astro';
+import T from './T.astro';
+interface Props {
+  pub: Publication;
+  uid: string;
+  /** Mã bài ở trang Publications, ví dụ J12 */
+  label?: string;
+}
+const { pub, uid, label } = Astro.props;
+const type = pubType(pub);
+const status = (pub.status ?? '').toLowerCase();
+const search = [pub.title, pub.authors, pub.venue, pub.year].join(' ').toLowerCase();
+const indexes = (pub.indexing ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+const link = pub.url || (pub.doi && `https://doi.org/${pub.doi}`);
+---
+<li
+  class="pub reveal"
+  id={label ?? uid}
+  data-type={type}
+  data-index={(pub.indexing ?? '').toLowerCase()}
+  data-search={search}
+  data-title={pub.title}
+  data-authors={pub.authors}
+  data-venue={pub.venue ?? ''}
+  data-year={pub.year}
+  data-doi={pub.doi ?? ''}
+>
+  {label && <span class="pub-label">[{label}]</span>}
+  <div class="pub-body">
+    <div class="pub-title">{link ? <a href={link}>{pub.title}</a> : pub.title}</div>
+    <div class="pub-authors"><Authors authors={pub.authors} /></div>
+    <div class="pub-venue"><em>{pub.venue}</em>, {pub.year}.</div>
+    <div class="pub-meta">
+      <span class={`tag tag-${type}`}><T k={`t_${type}`} /></span>
+      {indexes.map((name) => <span class="tag tag-idx">{name}</span>)}
+      {status && status !== 'published' && (
+        <span class:list={['tag tag-status', { 'is-review': /review|submitted/.test(status) }]}>{status === 'accepted' ? <T k="st_accepted" /> : pub.status}</span>
+      )}
+      <span class="pub-links">
+        {pub.doi && <a class="lnk" href={`https://doi.org/${pub.doi}`}>doi:{pub.doi}</a>}
+        {pub.pdf && <a class="lnk" href={pub.pdf}><i class="fa-regular fa-file-pdf"></i> PDF</a>}
+        {pub.code && <a class="lnk" href={pub.code}><i class="fa-brands fa-github"></i> Code</a>}
+        {pub.dataset && <a class="lnk" href={pub.dataset}><i class="fa-solid fa-database"></i> <T k="data" /></a>}
+        {pub.abstract && <button class="lnk" onclick={`togglePanel(this,'abs-${uid}')`}><T k="abstract" /></button>}
+        <button class="lnk" onclick={`toggleBib(this,'bib-${uid}')`}>BibTeX</button>
+      </span>
+    </div>
+    {pub.abstract && <div class="panel" id={`abs-${uid}`} set:html={markdown(pub.abstract)} />}
+    <div class="panel panel-bib" id={`bib-${uid}`}><button class="copy-btn" onclick="copyBib(this)"><i class="fa-regular fa-copy"></i> <T k="copy" /></button><pre><code>{pub.bibtex}</code></pre></div>
+  </div>
+</li>

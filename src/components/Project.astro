@@ -1,0 +1,14 @@
+---
+import type { Project } from '../lib/data';
+import Bi from './Bi.astro';
+interface Props { project: Project }
+const { project: pr } = Astro.props;
+---
+<li class="proj">
+  <div class="proj-period">{pr.period || '—'}</div>
+  <div class="proj-body">
+    <h3>{pr.url ? <a href={pr.url}>{pr.title}</a> : pr.title}</h3>
+    <p class="proj-meta">{pr.role && <span><Bi en={pr.role} vi={pr.role_vi} /></span>}{pr.funding && <span><Bi en={pr.funding} vi={pr.funding_vi} /></span>}</p>
+    {pr.summary && <div class="proj-sum"><Bi en={pr.summary} vi={pr.summary_vi} md="block" /></div>}
+  </div>
+</li>

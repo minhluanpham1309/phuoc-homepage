@@ -1,0 +1,15 @@
+---
+import type { Student } from '../lib/data';
+import Bi from './Bi.astro';
+import Section from './Section.astro';
+import T from './T.astro';
+interface Props { label: string; topic: string; students: Student[] }
+const { label, topic, students } = Astro.props;
+---
+<Section label={label}>
+<table class="booktabs stu"><thead><tr><th>#</th><th><T k="student" /></th><th><T k={topic} /></th><th><T k="institution" /></th><th><T k="status" /></th></tr></thead><tbody>
+{students.map((s, i) => (
+  <tr><td class="num">{i + 1}</td><td class="nm">{s.name}</td><td>{s.thesis ? <em>{s.thesis}</em> : <span class="muted">—</span>}</td><td><Bi en={s.institution} vi={s.institution_vi} /></td><td>{s.status === 'Graduated' ? <span class="tag"><T k="graduated" /> {s.year}</span> : <span class="tag tag-status is-review"><T k="in_progress" /></span>}</td></tr>
+))}
+</tbody></table>
+</Section>

@@ -1,0 +1,13 @@
+---
+import NewsList from '../components/NewsList.astro';
+import Page from '../layouts/Page.astro';
+import { news } from '../lib/data';
+---
+<Page
+  title="News"
+  titleVi="Tin tức"
+  description="Papers, talks and group updates."
+  descriptionVi="Bài báo mới, báo cáo và hoạt động của nhóm."
+>
+  <NewsList items={news} reveal />
+</Page>
