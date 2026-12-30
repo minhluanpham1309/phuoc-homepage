@@ -233,17 +233,17 @@ publications:
   dataset: ''
   abstract: ''
   bibtex: ''
-- title: Developing an Automatic Question Answering System for Primary-Level Informatics Based on Transformer Models
+- title: Developing an Automatic Question Answering System for Primary-Level Informatics Using Transformer Models
   authors: Thom Nguyen, Phuoc Tran*, Thanh Phuong Tran, Minh-Luan Pham, Vy-Ha T. Huynh
-  venue: The 19th Conference on Fundamental and Applied IT Research (FAIR 2026)
+  venue: 2026 19th National Conference on Fundamental and Applied IT Research (FAIR), IEEE, pp. 115–121
   venue_short: FAIR 2026
   year: 2026
   type: conference
-  indexing: ''
-  status: Accepted
+  indexing: IEEE Xplore
+  status: Published
   selected: false
-  doi: ''
-  url: ''
+  doi: 10.1109/FAIR71071.2026.11826102
+  url: https://ieeexplore.ieee.org/document/11826102
   pdf: ''
   code: ''
   dataset: ''
