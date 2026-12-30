@@ -1,26 +1,4 @@
 publications:
-- title: 'Transformer-Based Multi-Label Classification of User Feedback: Diagnosing Under-Annotation and Domain Shift in Multilingual Hospitality Reviews'
-  authors: Phuoc Tran*, Minh-Luan Pham, Vy-Ha T. Huynh, Thom Nguyen
-  venue: Intelligent Automation & Soft Computing (Tech Science Press)
-  venue_short: IASC
-  year: 2027
-  type: journal
-  indexing: Scopus
-  status: Accepted
-  selected: false
-  doi: ''
-  url: ''
-  pdf: ''
-  code: https://github.com/minhluanpham1309/under-annotation-absa
-  dataset: ''
-  abstract: |
-    mBERT, XLM-R and the mT5-small encoder are fine-tuned for nine-aspect multi-label
-    classification of hotel and restaurant review sentences in English, Vietnamese, Chinese
-    and Japanese, and evaluated on a human-verified Vietnamese hotel-review set and three
-    SemEval test sets. The models keep precision on the target set but lose recall, and most
-    label errors are omissions, which points to under-annotation of the training data rather
-    than domain shift. Re-tuning decision thresholds on target data recovers 4–6 micro-F1 points.
-  bibtex: ''
 - title: Cross-Dataset Evaluation of Collaborative Filtering and Graph-Based Models for POI Recommendation
   authors: Vy-Ha T. Huynh, Minh-Luan Pham, Phuong Tran, Phuoc Tran*
   venue: International Journal of Innovative Computing, Information and Control (IJICIC), vol. 22, no. 3
@@ -124,9 +102,9 @@ publications:
   year: 2026
   type: journal
   indexing: Scopus
-  status: Accepted
+  status: Published
   selected: false
-  doi: ''
+  doi: 10.1504/IJIIDS.2026.10079353
   url: ''
   pdf: ''
   code: ''
@@ -241,14 +219,14 @@ publications:
     }
 - title: 'BiKoop: Bidirectional Koopman Operators with Smooth Regime Gating for Univariate Time Series Forecasting'
   authors: Phien Nguyen, Khiem Huynh, Phuoc Tran*
-  venue: IEEE Access
+  venue: IEEE Access, vol. 14, pp. 136820–136847
   venue_short: IEEE Access
   year: 2026
   type: journal
   indexing: SCIE
   status: Published
   selected: false
-  doi: ''
+  doi: 10.1109/ACCESS.2026.3729127
   url: https://ieeexplore.ieee.org/document/11673102
   pdf: ''
   code: ''
@@ -318,6 +296,28 @@ publications:
   code: ''
   dataset: ''
   abstract: ''
+  bibtex: ''
+- title: 'Transformer-Based Multi-Label Classification of User Feedback: Diagnosing Under-Annotation and Domain Shift in Multilingual Hospitality Reviews'
+  authors: Phuoc Tran*, Minh-Luan Pham, Vy-Ha T. Huynh, Thom Nguyen
+  venue: 'Intelligent Automation & Soft Computing (Tech Science Press), Online First'
+  venue_short: IASC
+  year: 2026
+  type: journal
+  indexing: Scopus
+  status: Published
+  selected: false
+  doi: 10.32604/iasc.2026.094513
+  url: https://www.techscience.com/iasc/online/detail/29678
+  pdf: ''
+  code: https://github.com/minhluanpham1309/under-annotation-absa
+  dataset: ''
+  abstract: |
+    mBERT, XLM-R and the mT5-small encoder are fine-tuned for nine-aspect multi-label
+    classification of hotel and restaurant review sentences in English, Vietnamese, Chinese
+    and Japanese, and evaluated on a human-verified Vietnamese hotel-review set and three
+    SemEval test sets. The models keep precision on the target set but lose recall, and most
+    label errors are omissions, which points to under-annotation of the training data rather
+    than domain shift. Re-tuning decision thresholds on target data recovers 4–6 micro-F1 points.
   bibtex: ''
 - title: Ứng dụng các mô hình học máy trong phân tích cảm xúc bình luận chính trị – xã hội
   authors: Trần Đào Minh Hải, Trần Tam Khôi, Lê Thị Vĩnh Thanh, Trần Thanh Phước*
